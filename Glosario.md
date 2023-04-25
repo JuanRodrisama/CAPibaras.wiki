@@ -1,3 +1,14 @@
+## CLOUD 
+Servicio de infraestructura y almacenamiento remoto que permite a los usuarios acceder a recursos informaticos en línea en lugar de alojarlos en sus propios servidores. Los 3 servicios que pueden ofrecer son:
+<ul>
+<li>**Infraestructura como servicio**(IaaS): Proporciona acceso a los servidores, tienen mayor control sobre la configuración de la infraestructura.</li>
+<li>**Plataforma como estructura**(Paas): Proporiona la posibilidad de crear y alojar aplicaciones sin tener que preocuparse de la infraestructura.</li>
+<li>**Software como servicio**(SaaS): Proporciona a los usuarios acceso a las aplicaciones y software a traves de internet sin tener que instalar ningun programa en local.</li>
+</ul>
+
+## SAP (Sistemas, Aplicaciones y Productos para el Procesamiento de Datos)
+Sap es un software de gestión para empresas que enlaza todas las patas de una empresa.
+
 ### GIT
 Es un gestor de repositorios, permite trabajar en proyectos de forma colaborativa. Se puede hacer un seguimiento de los cambios, también permite gestionar y fusionar las versiones del código.
 

@@ -9,6 +9,19 @@ Servicio de infraestructura y almacenamiento remoto que permite a los usuarios a
 ## SLA
 Compromiso de tiempo en atender y arreglar un incidente.
 
+## METODOLOGIAS
+<ul>
+<li>Agile: Metodología de trabajo que se centra en responder a las necesidades y que van surgiendo sobre la marcha en lugar de tener un trabajo fijo y detallado. Se realizan entregas en periodos regulares llamados "Sprints"  lo que permite al equipo ajustar su trabajo con a las necesidades. Los diferentes roles que podemos encontrar en una metodología Agile son:
+<ul>
+<li>Producto Owner: Prioriza las caracteristicas y funcionalidades a implementar y se asegura de que el equipo este trabajando en tareas adecuadas. </li>
+<li>Scrum Master: Lidera los equipos garantizando que se sigan las practivas y principios de Scrum.</<li>
+<li>Develoment Team: Miembros del equipo que se encargan de implementar las caracteristicas y funcionalidades del producto.</li>
+</ul>
+</li>
+<li>Itil: Metodología </li>
+
+## SPRINT
+
 ## Service Delivery Manager (SDM)
 Rol en la empresa con contacto directo con el cliente y gestiona a interacción con este. Encargado de gestionar y coordinar la entrega de servicios.
 

@@ -6,6 +6,18 @@ Servicio de infraestructura y almacenamiento remoto que permite a los usuarios a
 <li>**Software como servicio**(SaaS): Proporciona a los usuarios acceso a las aplicaciones y software a traves de internet sin tener que instalar ningun programa en local.</li>
 </ul>
 
+## SLA
+Compromiso de tiempo en atender y arreglar un incidente.
+
+## Service Delivery Manager (SDM)
+Rol en la empresa con contacto directo con el cliente y gestiona a interacción con este. Encargado de gestionar y coordinar la entrega de servicios.
+
+## Operation Leader (OP)
+Concentra la parte operativa y tiene relación con el cliente y relacion directa con el SDM.
+
+## Team Leader (TL)
+Rol que coordina un equipo de trabajo en la realización de tareas.
+
 ## SAP (Sistemas, Aplicaciones y Productos para el Procesamiento de Datos)
 Sap es un software de gestión para empresas que enlaza todas las patas de una empresa.
 

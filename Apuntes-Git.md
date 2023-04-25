@@ -20,9 +20,9 @@
 	<li><code>git commit --amend -m "&lt;nota&gt;"</code> - Modificar el último nombre del commit</li>
 	<li><code>git reset --soft HEAD^</code> - El HEAD^ apunta al último commit de la rama "main"</li>
 	<li><code>git reset --hard &lt;hash del commit&gt;</code> - Para volver al momento del commit que has puesto en el hash</li>
-	<li><code>soft = No destructivo</code></li>
-	<li><code>Mixed = Mixto</code></li>
-	<li><code>Hard = Destructivo</code></li>
+	<li><code>     *soft = No destructivo</code></li>
+	<li><code>     *Mixed = Mixto</code></li>
+	<li><code>     *Hard = Destructivo</code></li>
 	<li><code>git reflog</code> - Historial de todos los cambios</li>
 	<li><code>git mv &lt;nombre viejo archivo&gt; &lt;nombre nuevo archivo&gt;</code> - Renombra un archivo</li>
 	<li><code>git rm &lt;nombre archivo&gt;</code> - Elimina un archivo</li>

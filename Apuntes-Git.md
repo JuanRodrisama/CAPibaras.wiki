@@ -1,4 +1,4 @@
-<h2>Comandos de Git</h2>
+<h2>Comandos generales de Git</h2>
 <ul>
 	<li><code>git config --global user.name "&lt;nombre&gt;"</code> - Configura el nombre de usuario</li>
 	<li><code>git config --global user.email "&lt;email&gt;"</code> - Configura el email del usuario</li>
@@ -30,6 +30,15 @@
 	<li><code>git rm &lt;nombre archivo&gt;</code> - Elimina un archivo</li>
 	<li><code>git branch &lt;nombre&gt;</code> - Crea una rama</li>
 	<li><code>git checkout &lt;nombre de la rama&gt;</code> - Para cambiar a esa rama</li>
+</ul>
+<h2>Git Pull, Push, Clone</h2>
+<ul>
+  <li><code>git remote add origin &lt;url&gt;</code>: Asocia el repositorio local con un repositorio remoto y establece el nombre del repositorio remoto como "origin". La URL es la dirección del repositorio remoto que quieres asociar.</li>
+  <li><code>git clone &lt;url&gt;</code>: Clona un repositorio remoto en tu máquina local. La URL es la dirección del repositorio remoto en el que quieres trabajar.</li>
+  <li><code>git pull</code>: Descarga los cambios más recientes del repositorio remoto y los fusiona con tus cambios locales.</li>
+  <li><code>git push</code>: Sube tus cambios locales al repositorio remoto.</li>
+  <li><code>git push &lt;remote&gt; &lt;branch&gt;</code>: Sube los cambios locales de la rama especificada al repositorio remoto especificado. Por ejemplo, git push origin main.</li>
+  <li><code>git pull --rebase</code>: Descarga los cambios más recientes del repositorio remoto y los fusiona con tus cambios locales mediante un rebase en lugar de un merge.</li>
 </ul>
 <h2>Git Branching y Merging</h2>
 <p>Para trabajar con ramas en Git, podemos utilizar los siguientes comandos:</p>

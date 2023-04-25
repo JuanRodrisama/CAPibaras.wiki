@@ -6,7 +6,9 @@
 	<li><code>git config --global -e</code> - Ver nombre y email y usuario</li>
 	<li><code>git init</code> - Inicializa el repositorio en la carpeta</li>
 	<li><code>git status</code> - Información sobre commits y ramas sobre las que estamos trabajando</li>
+<ul>
 	<li><code>git status --short</code></li>
+</ul>
 	<li><code>git add .</code> - Prepara todos los archivos para hacer commit</li>
 	<li><code>git reset &lt;archivo&gt;</code> - Elimina el archivo para hacerle commit</li>
 	<li><code>git commit -m "&lt;nombre del commit&gt;"</code> - Realiza el commit</li>

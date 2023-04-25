@@ -19,7 +19,7 @@ Compromiso de tiempo en atender y arreglar un incidente.
 </ul>
 </li>
 <li>Itil: Metodología </li>
-
+</ul>
 ## SPRINT
 
 ## Service Delivery Manager (SDM)

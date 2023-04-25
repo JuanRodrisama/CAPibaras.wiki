@@ -20,7 +20,6 @@ Compromiso de tiempo en atender y arreglar un incidente.
 </li>
 <li>Itil: Metodología </li>
 </ul>
-## SPRINT
 
 ## Service Delivery Manager (SDM)
 Rol en la empresa con contacto directo con el cliente y gestiona a interacción con este. Encargado de gestionar y coordinar la entrega de servicios.

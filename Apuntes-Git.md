@@ -1,4 +1,4 @@
-<h2>Comandos generales de Git</h2>
+<h2>Resumen de comandos generales de Git</h2>
 <ul>
 	<li><code>git config --global user.name "&lt;nombre&gt;"</code> - Configura el nombre de usuario</li>
 	<li><code>git config --global user.email "&lt;email&gt;"</code> - Configura el email del usuario</li>
@@ -32,6 +32,21 @@
 	<li><code>git rm &lt;nombre archivo&gt;</code> - Elimina un archivo</li>
 	<li><code>git branch &lt;nombre&gt;</code> - Crea una rama</li>
 	<li><code>git checkout &lt;nombre de la rama&gt;</code> - Para cambiar a esa rama</li>
+        <li><code>git tag &lt;name&gt;</code>: Coloca un tag a un commit.</li>
+        <li><code>git tag -a &lt;text&gt; -m "&lt;text&gt;"</code>:</code>: Crea un tag con anotación y mensaje.</li>
+        <li><code>git show &lt;nombre del tag&gt;</code>: Muestra los datos de un commit con el nombre del tag.</li>
+        <li><code>git stash</code>: Baúl donde guardar de forma temporal el proyecto.</li>
+        <li><code>git stash list</code>: Lista de los stash.</li>
+        <li><code>git stash pop</code>: Carga el stash.</li>
+        <li><code>git stash clear</code>: Limpia los registros de stash.</li>
+        <li><code>git stash apply stash@{&lt;numero&gt;}</code>: Te devuelve a un stash.</li>
+        <li><code>git stash drop stash@{&lt;numero&gt;}</code>: Elimina un stash.</li>
+        <li><code>git stash show stash@{&lt;numero&gt;}</code>: Información sobre un stash.</li>
+        <li><code>git stash save "&lt;text&gt;"</code>: Se agrega una etiqueta a un stash.</li>
+        <li><code>git stash list --stat</code>: Información sobre la listas de stash.</li>
+        <li><code>git rebase &lt;master&gt;</code>: Integra modificaciones de una rama a otra.</li>
+        <li><code>git rebase –i HEAD~&lt;numero de commits antes del header&gt;</code>: Para unir 2 commits, cambiar nombre de un commit.</li>
+        <li><code>git push –u &lt;nombre repositorio&gt; &lt;branch&gt;</code>: Sube los cambios locales al repositorio remoto y establece la rama como upstream para futuros push.</li>
 </ul>
 <h2>Git Pull, Push, Clone</h2>
 <ul>

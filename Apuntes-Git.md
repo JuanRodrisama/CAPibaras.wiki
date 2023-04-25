@@ -71,3 +71,9 @@
 <li><code>git rebase -p</code>: Pasa los cambios en las ramas de padres a los commits en el rebase, manteniendo la información original de los padres.</li>
 <li><code>git rebase -s &lt;strategy&gt;</code>: Utiliza una estrategia de merge específica para el rebase (por ejemplo, `recursive` o `octopus`).</li>
 </ul>
+<h2>Git Alias</h2>
+<p>Git alias es una funcionalidad de Git que permite crear atajos o abreviaciones para comandos de Git largos y frecuentemente usados.</p>
+<ul>
+<li><code>git config --global alias.s "status --short"</code>: Crea un alias para ejecutar el comando <code>git status --short</code>.</li>
+<li><code>git config --global alias.lg "log --graph --abbrev-commit --decorate --format=format:'%C(bold blue)%h%C(reset) - %C(bold green)(%ar)%C(reset) %C(white)%s%C(reset) %C(dim white)- %an%C(reset)%C(bold yellow)%d%C(reset)' --all"</code>: Crea un alias para el comando <code>git log --graph --abbrev-commit --decorate --format=format:'%C(bold blue)%h%C(reset) - %C(bold green)(%ar)%C(reset) %C(white)%s%C(reset) %C(dim white)- %an%C(reset)%C(bold yellow)%d%C(reset)' --all</code>.</li>
+

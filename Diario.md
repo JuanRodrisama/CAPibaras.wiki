@@ -1,3 +1,5 @@
 24/04/2023 - MiguelLafu
 
 El día de hoy, hemos compuesto el equipo 2, elegimos el nombre de CAPibaras para representar a nuestro equipo. Habilitamos el Git-hub para el uso de todos los compañeros, tanto para subir y bajar los cambios realizados. 
+
+25/04/2023 - Andrea Huerta El día de hoy hemos actualizado el README, junto con la Wiki, donde añadimos unos apartados nuevos --> Apuntes de Git, Diario y Glosario.

@@ -18,7 +18,7 @@ Compromiso de tiempo en atender y arreglar un incidente.
 <li>Develoment Team: Miembros del equipo que se encargan de implementar las caracteristicas y funcionalidades del producto.</li>
 </ul>
 </li>
-<li>Itil: Metodología </li>
+<li>Itil: Metodología para atender a los clientes de una manera enfocada a el desarrollo de un servicio ien ontrolado y de la manera mas eficiente. </li>
 </ul>
 
 ## Service Delivery Manager (SDM)

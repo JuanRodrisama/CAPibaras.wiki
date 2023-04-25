@@ -59,3 +59,15 @@
   <li><code>git stash save "&lt;text&gt;"</code>: Guarda los cambios en un stash con una etiqueta.</li>
   <li><code>git stash list --stat</code>: Muestra información sobre los stash guardados.</li>
 </ul>
+<h2>Git Rebase</h2>
+<p>Git Rebase permite reorganizar la historia de un proyecto, alterando la secuencia de confirmaciones en una rama, para hacer que la historia sea más clara y legible:</p>
+<ul>
+<li><code>git rebase -i &lt;commit&gt;</code>: Inicia un rebase interactivo, que permite reordenar, editar o eliminar commits.</li>
+<li><code>git rebase &lt;branch&gt;</code>: Aplica los cambios de la rama especificada en la rama actual.</li>
+<li><code>git rebase --continue</code>: Continúa con el rebase después de solucionar conflictos.</li>
+<li><code>git rebase --abort</code>: Aborta el rebase y vuelve al estado anterior.</li>
+<li><code>git rebase --skip</code>: Descarta el commit actual en el rebase y pasa al siguiente.</li>
+<li><code>git rebase --onto &lt;nueva_base&gt; &lt;vieja_base&gt;</code>: Crea un nuevo árbol de cambios basado en una rama diferente a la actual.</li>
+<li><code>git rebase -p</code>: Pasa los cambios en las ramas de padres a los commits en el rebase, manteniendo la información original de los padres.</li>
+<li><code>git rebase -s &lt;strategy&gt;</code>: Utiliza una estrategia de merge específica para el rebase (por ejemplo, `recursive` o `octopus`).</li>
+</ul>

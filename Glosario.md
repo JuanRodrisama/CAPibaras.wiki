@@ -39,3 +39,6 @@ Es un gestor de repositorios, permite trabajar en proyectos de forma colaborativ
 ## DevOps
 La cultura DevOps es una forma de trabajo en equipo entre desarrolladores (Dev) y operaciones(Ops) que se enfoca en la mejora continua y la colaboración para mejorar la eficiencia en el desarrollo y la entrega de software.
 
+## Mural
+Es un sistema que ofrece un espacio de trabajo compartido, en el cual colaborar con equipo o guiarlo se vuelve más sencillo. Facilitando la mejora de las habilidades colectivas a la vez que se consigue un progreso rápido sobre un proyecto.
+

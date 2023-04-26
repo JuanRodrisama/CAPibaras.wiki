@@ -5,3 +5,7 @@ El día de hoy, hemos compuesto el equipo 2, elegimos el nombre de CAPibaras par
 25/04/2023 - Andrea Huerta 
 
 El día de hoy hemos actualizado el README, junto con la Wiki, donde añadimos unos apartados nuevos --> Apuntes de Git, Diario y Glosario.
+
+26/04/2023 - Juan Rodríguez 
+
+En el día de hoy hemos seguido rellenado los apuntes de Git y rellenando el glosario con nuevas palabras.

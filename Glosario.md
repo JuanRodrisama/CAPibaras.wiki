@@ -6,8 +6,8 @@ Servicio de infraestructura y almacenamiento remoto que permite a los usuarios a
 <li>Software como servicio (SaaS): Proporciona a los usuarios acceso a las aplicaciones y software a traves de internet sin tener que instalar ningun programa en local.</li>
 </ul>
 
-<ul>
 ### AWS
+<ul>
 <li>Amazon Virtual Private Cloud (VPC): Es un servicio de computación en la nube comercial que brinda a los usuarios una nube privada virtual, ofreciendo un control total sobre su entorno de red virtual, incluida la colocación de recursos, la conectividad y la seguridad.</li>
 </ul>
 

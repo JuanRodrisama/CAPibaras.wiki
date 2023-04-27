@@ -6,6 +6,9 @@ Servicio de infraestructura y almacenamiento remoto que permite a los usuarios a
 <li>Software como servicio (SaaS): Proporciona a los usuarios acceso a las aplicaciones y software a traves de internet sin tener que instalar ningun programa en local.</li>
 </ul>
 
+### AWS
+<li>Amazon Virtual Private Cloud (VPC): Es un servicio de computación en la nube comercial que brinda a los usuarios una nube privada virtual, ofreciendo un control total sobre su entorno de red virtual, incluida la colocación de recursos, la conectividad y la seguridad.</li>
+
 ## SLA
 Compromiso de tiempo en atender y arreglar un incidente.
 
@@ -48,5 +51,3 @@ Software de Infraestructura como código (IaC), permite definir y configurar la 
 ## Infraestructura como código (IaS)
 Es el aprovisionamiento de la Infraestructura a través de un software para obtener entornos consistentes y predecibles.
 
-## AWS
-<li>Amazon Virtual Private Cloud (VPC): Es un servicio de computación en la nube comercial que brinda a los usuarios una nube privada virtual, ofreciendo un control total sobre su entorno de red virtual, incluida la colocación de recursos, la conectividad y la seguridad.</li>

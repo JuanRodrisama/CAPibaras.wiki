@@ -42,3 +42,8 @@ La cultura DevOps es una forma de trabajo en equipo entre desarrolladores (Dev) 
 ## Mural
 Es un sistema que ofrece un espacio de trabajo compartido, en el cual colaborar con equipo o guiarlo se vuelve más sencillo. Facilitando la mejora de las habilidades colectivas a la vez que se consigue un progreso rápido sobre un proyecto.
 
+## Terraform
+Software de Infraestructura como código (IaC), permite definir y configurar la infraestructura de un centro de datos en un lenguaje de alto nivel haciendo un plan de ejecución para desplegar la infraestructura.
+
+## Infraestructura como código (IaS)
+Es el aprovisionamiento de la Infraestructura a través de un software para obtener entornos consistentes y predecibles.

@@ -9,3 +9,7 @@ El día de hoy hemos actualizado el README, junto con la Wiki, donde añadimos u
 26/04/2023 - Juan Rodríguez 
 
 En el día de hoy hemos seguido rellenado los apuntes de Git y rellenando el glosario con nuevas palabras.
+
+27/04/2023 - Adrián Naves
+
+El día de hoy seguimos editando un poco el glosario y hemos determinado quien hace las tareas cada día.

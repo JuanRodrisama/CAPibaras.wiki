@@ -47,3 +47,6 @@ Software de Infraestructura como código (IaC), permite definir y configurar la 
 
 ## Infraestructura como código (IaS)
 Es el aprovisionamiento de la Infraestructura a través de un software para obtener entornos consistentes y predecibles.
+
+## AWS
+<li>Amazon Virtual Private Cloud (VPC): Es un servicio de computación en la nube comercial que brinda a los usuarios una nube privada virtual, ofreciendo un control total sobre su entorno de red virtual, incluida la colocación de recursos, la conectividad y la seguridad.</li>

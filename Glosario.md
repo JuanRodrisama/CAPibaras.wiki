@@ -8,7 +8,7 @@ Servicio de infraestructura y almacenamiento remoto que permite a los usuarios a
 
 ### AWS
 <ul>
-<li>Amazon Virtual Private Cloud (VPC): Es un servicio de computación en la nube comercial que brinda a los usuarios una nube privada virtual, ofreciendo un control total sobre su entorno de red virtual, incluida la colocación de recursos, la conectividad y la seguridad.a</li>
+<li>Amazon Virtual Private Cloud (VPC): Es un servicio de computación en la nube comercial que brinda a los usuarios una nube privada virtual, ofreciendo un control total sobre su entorno de red virtual, incluida la colocación de recursos, la conectividad y la seguridad.</li>
 </ul>
 
 ## SLA

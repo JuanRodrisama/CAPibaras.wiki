@@ -50,6 +50,12 @@ Es un sistema que ofrece un espacio de trabajo compartido, en el cual colaborar 
 ## Terraform
 Software de Infraestructura como código (IaC), permite definir y configurar la infraestructura de un centro de datos en un lenguaje de alto nivel haciendo un plan de ejecución para desplegar la infraestructura.
 
+## Amazon RDS (Relational Database Service)
+Servicio web que permite crear, configurar y gestionar una base de datos relacional basada en la infraestructura en la nube de Amazon Web Services (AWS).
+
+Entre las principales ventajas de Amazon RDS como base de datos en la nube está la posibilidad para los clientes de tener su información almacenada en la propia infraestructura de Amazon, permitiendo al usuario olvidarse de su mantenimiento y centrarse únicamente en las labores de gestión interna de datos.
+
 ## Infraestructura como código (IaS)
 Es el aprovisionamiento de la Infraestructura a través de un software para obtener entornos consistentes y predecibles.
+
 

@@ -102,9 +102,9 @@
 <h2>Git Alias</h2>
 <p>Git alias es una funcionalidad de Git que permite crear atajos o abreviaciones para comandos de Git largos y frecuentemente usados.</p>
 <ul>
-<li><code>git config --global alias.s "status --short"</code>: Crea un alias para ejecutar el comando <code></li>
+<li><code>git config --global alias.s "status --short"</code>: Crea un alias para ejecutar el comando</li>
 <ul>
-<li>status --short</code>.</li>
+<li><code>status --short</code></li>
 </ul>
 <li><code>git config --global alias.lg "log --graph --abbrev-commit --decorate --format=format:'%C(bold blue)%h%C(reset) - %C(bold green)(%ar)%C(reset) %C(white)%s%C(reset) %C(dim white)- %an%C(reset)%C(bold yellow)%d%C(reset)' --all"</code>: Crea un aliaspara ejecutar el comando de Git Log de forma cuqui <3.</li>
 </ul>

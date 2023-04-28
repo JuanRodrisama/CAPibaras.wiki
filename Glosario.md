@@ -99,14 +99,14 @@ La cultura DevOps es una forma de trabajo en equipo entre desarrolladores (Dev) 
 # SOFTWARE
 <ul> 
 
-<li> Mural
+<li><b> Mural</b>
     Es un sistema que ofrece un espacio de trabajo compartido, en el cual colaborar con equipo o guiarlo se vuelve más sencillo. Facilitando la mejora de las habilidades colectivas a la vez que se consigue un progreso rápido sobre un proyecto.
 </li>
 
-<li>GIT
+<li><b>GIT</b>
     Es un gestor de repositorios, permite trabajar en proyectos de forma colaborativa. Se puede hacer un seguimiento de los cambios, también permite gestionar y fusionar las versiones del código.
 </li>
-<li>Terraform
+<li><b>Terraform</b>
     Software de Infraestructura como código (IaC), permite definir y configurar la infraestructura de un centro de datos en un lenguaje de alto nivel haciendo un plan de ejecución para desplegar la infraestructura.
 </li>
 </ul>

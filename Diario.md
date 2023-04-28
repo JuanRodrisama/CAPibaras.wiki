@@ -13,3 +13,8 @@ En el día de hoy hemos seguido rellenado los apuntes de Git y rellenando el glo
 27/04/2023 - Adrián Naves
 
 El día de hoy seguimos editando un poco el glosario y hemos determinado quien hace las tareas cada día.
+
+28/04/2023 - Juan M. Nodal
+
+Se han añadido nuevos términos al glosario.
+Se han añadido apuntes de Terraform.

@@ -2,8 +2,9 @@
 <ul>
 <li><code>terraform -help </code>: Despliega las opciones de Terraform.</li>
 <li><code>terraform init </code>: Descarga el directorio, descarga los proveedores</li>
-- terraform init -get-plugins = false  --> Inicializa el directorio, no descarga los proveedores
-- terraform init -verify-plugins = false  --> Inicializa el directorio, no verifica los plugins validando con una firma Hashicorp
+<li><code>terraform init -get-plugins = false </code>: Inicializa el directorio, no descarga los proveedores.</li>
+<li><code>terraform init -verify-plugins = false </code>: Inicializa el directorio, no verifica los plugins validando con una firma Hashicorp.</li>
+</ul>
 COMANDOS GET
 - terraform get  --> Descarga y actualiza los módulos mencioandos en el módulo raíz
 - terraform get -update = true  --> Los módulos ya descargados se comprobarán en busca de las actualizaciones y se actualizarán

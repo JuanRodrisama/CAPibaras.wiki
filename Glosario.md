@@ -29,6 +29,7 @@ Servicio de infraestructura y almacenamiento remoto que permite a los usuarios a
 </p>
 </li>
 </ul>
+
 ## Programas
 <ul>
 <li>Programa Standalone --> programa que puede trabajar de manera autónoma, es decir, que se puede instalar y ejecutar, o simplemente ejecutar, en un sistema sin necesidad de nada más.
@@ -59,6 +60,7 @@ El back end del sitio web consiste en un servidor, una aplicación y una base de
 <li>Front End --> parte de una aplicación que interactúa con los usuarios, es conocida como el lado del cliente. Básicamente es todo lo que vemos en la pantalla cuando accedemos a un sitio web o aplicación: tipos de letra, colores, adaptación para distintas pantallas(RWD), los efectos del ratón, teclado, movimientos, desplazamientos, efectos visuales…
 </li>
 </ul>
+
 ## Middleware
 <ul>
     <li>El término middleware se refiere al sistema de software que ofrece funciones y servicios de nube comunes para las aplicaciones, de modo que los desarrolladores y los equipos de operaciones puedan diseñarlas e implementarlas con mayor eficiencia. Además, permite conectar las aplicaciones, los datos y los usuarios. By RedHat.</li>

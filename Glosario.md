@@ -25,7 +25,8 @@ Servicio de infraestructura y almacenamiento remoto que permite a los usuarios a
  <li> Amazon RDS (Relational Database Service)
     Servicio web que permite crear, configurar y gestionar una base de datos relacional basada en la infraestructura en la nube de Amazon Web Services (AWS).
 
-    Entre las principales ventajas de Amazon RDS como base de datos en la nube está la posibilidad para los clientes de tener su información almacenada en la propia infraestructura de Amazon, permitiendo al usuario olvidarse de su mantenimiento y centrarse únicamente en las labores de gestión interna de datos. </li>
+    Entre las principales ventajas de Amazon RDS como base de datos en la nube está la posibilidad para los clientes de tener su información almacenada en la propia infraestructura de Amazon, permitiendo al usuario olvidarse de su mantenimiento y centrarse únicamente en las labores de gestión interna de datos. 
+</li>
 </ul>
 
 ## Middleware

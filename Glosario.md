@@ -1,6 +1,6 @@
 # METODOLOGIAS
 <ul>
-    <li><b>Agile:</b> Metodología de trabajo que se centra en responder a las necesidades y que van surgiendo sobre la marcha en lugar de tener un trabajo fijo y detallado. Se realizan entregas en periodos regulares llamados "Sprints"  lo que permite al equipo ajustar su trabajo con a las necesidades. Los diferentes roles que podemos encontrar en una metodología Agile son:
+    <li><b>Agile:</b> Metodología de trabajo que se centra en responder a las necesidades y que van surgiendo sobre la marcha en lugar de tener un trabajo fijo y detallado. Se realizan entregas en periodos regulares llamados <i>"Sprints"</i>  lo que permite al equipo ajustar su trabajo con a las necesidades. Los diferentes roles que podemos encontrar en una metodología Agile son:
         <ul>
             <li>Producto Owner: Prioriza las caracteristicas y funcionalidades a implementar y se asegura de que el equipo este trabajando en tareas adecuadas. </li>
             <li>Scrum Master: Lidera los equipos garantizando que se sigan las practivas y principios de Scrum.</li>
@@ -53,7 +53,7 @@ Flexibilidad consistente
 Servicios del middleware para cualquier objeto de Java.
 Soporte completo para JMX.
 </li>
-<li><b>Back End --></b> interior de las aplicaciones que viven en el servidor y al que a menudo se le denomina “el lado del servidor”.
+<li><b>Back End --></b> interior de las aplicaciones que viven en el servidor y al que a menudo se le denomina <i>“el lado del servidor”.</i>
 
 El back end del sitio web consiste en un servidor, una aplicación y una base de datos. Se toman los datos, se procesa la información y se envía al usuario.  Los desarrolladores de Front end y Back end suelen trabajar juntos para que todo funcione correctamente.
 </li>
@@ -70,7 +70,7 @@ El back end del sitio web consiste en un servidor, una aplicación y una base de
 
 ## Middleware
 <ul>
-    <li>El término middleware se refiere al sistema de software que ofrece funciones y servicios de nube comunes para las aplicaciones, de modo que los desarrolladores y los equipos de operaciones puedan diseñarlas e implementarlas con mayor eficiencia. Además, permite conectar las aplicaciones, los datos y los usuarios. By RedHat.</li>
+    <li>El término <i>middleware</i> se refiere al sistema de software que ofrece funciones y servicios de nube comunes para las aplicaciones, de modo que los desarrolladores y los equipos de operaciones puedan diseñarlas e implementarlas con mayor eficiencia. Además, permite conectar las aplicaciones, los datos y los usuarios. By RedHat.</li>
 </ul>
 
 

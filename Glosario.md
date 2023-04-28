@@ -29,7 +29,36 @@ Servicio de infraestructura y almacenamiento remoto que permite a los usuarios a
 </p>
 </li>
 </ul>
+## Programas
+<ul>
+<li>Programa Standalone --> programa que puede trabajar de manera autónoma, es decir, que se puede instalar y ejecutar, o simplemente ejecutar, en un sistema sin necesidad de nada más.
 
+</li>
+</ul>
+
+## Servidores
+<ul>
+<li>wildfly--> anteriormente conocido como JBoss AS, o simplemente JBoss, es un servidor de aplicaciones Java EE de código abierto implementado en Java puro, más concretamente la especificación Java EE. Al estar basado en Java, JBoss puede ser utilizado en cualquier sistema operativo para el que esté disponible la máquina virtual de Java. JBoss Inc., empresa fundada por Marc Fleury y que desarrolló inicialmente JBoss, fue adquirida por Red Hat en abril del 2006. En febrero de 2007, Marc Fleury deja Red Hat.
+</li>
+<li>Jboss AS --> primer servidor de aplicaciones de código abierto, preparado para la producción y certificado J2EE 1.4, disponible en el mercado, ofreciendo una plataforma de alto rendimiento para aplicaciones de e-business. Combinando una arquitectura orientada a servicios SOA, con una licencia GNU de código abierto, JBoss AS puede ser descargado, utilizado, incrustado y distribuido sin restricciones por la licencia.
+
+Las características destacadas de JBoss incluyen :
+
+Producto de licencia de código abierto sin coste adicional.
+Cumple los estándares.
+Confiable a nivel de empresa
+Incrustable, orientado a arquitectura de servicios.
+Flexibilidad consistente
+Servicios del middleware para cualquier objeto de Java.
+Soporte completo para JMX.
+</li>
+<li>Back End --> interior de las aplicaciones que viven en el servidor y al que a menudo se le denomina “el lado del servidor”.
+
+El back end del sitio web consiste en un servidor, una aplicación y una base de datos. Se toman los datos, se procesa la información y se envía al usuario.  Los desarrolladores de Front end y Back end suelen trabajar juntos para que todo funcione correctamente.
+</li>
+<li>Front End --> parte de una aplicación que interactúa con los usuarios, es conocida como el lado del cliente. Básicamente es todo lo que vemos en la pantalla cuando accedemos a un sitio web o aplicación: tipos de letra, colores, adaptación para distintas pantallas(RWD), los efectos del ratón, teclado, movimientos, desplazamientos, efectos visuales…
+</li>
+</ul>
 ## Middleware
 <ul>
     <li>El término middleware se refiere al sistema de software que ofrece funciones y servicios de nube comunes para las aplicaciones, de modo que los desarrolladores y los equipos de operaciones puedan diseñarlas e implementarlas con mayor eficiencia. Además, permite conectar las aplicaciones, los datos y los usuarios. By RedHat.</li>

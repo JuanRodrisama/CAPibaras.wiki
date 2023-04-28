@@ -12,8 +12,9 @@ Servicio de infraestructura y almacenamiento remoto que permite a los usuarios a
 </ul>
 
 ### Middleware
-
+<ul>
 <li>El término middleware se refiere al sistema de software que ofrece funciones y servicios de nube comunes para las aplicaciones, de modo que los desarrolladores y los equipos de operaciones puedan diseñarlas e implementarlas con mayor eficiencia. Además, permite conectar las aplicaciones, los datos y los usuarios. By RedHat.</li>
+</ul>
 
 
 ## SLA

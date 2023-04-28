@@ -30,14 +30,14 @@ Servicio de infraestructura y almacenamiento remoto que permite a los usuarios a
 </li>
 </ul>
 
-## Programas
+# PROGRAMAS
 <ul>
 <li>Programa Standalone --> programa que puede trabajar de manera autónoma, es decir, que se puede instalar y ejecutar, o simplemente ejecutar, en un sistema sin necesidad de nada más.
 
 </li>
 </ul>
 
-## Servidores
+# SERVIDORES
 <ul>
 <li>wildfly--> anteriormente conocido como JBoss AS, o simplemente JBoss, es un servidor de aplicaciones Java EE de código abierto implementado en Java puro, más concretamente la especificación Java EE. Al estar basado en Java, JBoss puede ser utilizado en cualquier sistema operativo para el que esté disponible la máquina virtual de Java. JBoss Inc., empresa fundada por Marc Fleury y que desarrolló inicialmente JBoss, fue adquirida por Red Hat en abril del 2006. En febrero de 2007, Marc Fleury deja Red Hat.
 </li>

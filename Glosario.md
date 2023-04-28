@@ -1,13 +1,13 @@
 # METODOLOGIAS
 <ul>
-    <li>Agile: Metodología de trabajo que se centra en responder a las necesidades y que van surgiendo sobre la marcha en lugar de tener un trabajo fijo y detallado. Se realizan entregas en periodos regulares llamados "Sprints"  lo que permite al equipo ajustar su trabajo con a las necesidades. Los diferentes roles que podemos encontrar en una metodología Agile son:
+    <li><b>Agile:</b> Metodología de trabajo que se centra en responder a las necesidades y que van surgiendo sobre la marcha en lugar de tener un trabajo fijo y detallado. Se realizan entregas en periodos regulares llamados <i>"Sprints"</i>  lo que permite al equipo ajustar su trabajo con a las necesidades. Los diferentes roles que podemos encontrar en una metodología Agile son:
         <ul>
             <li>Producto Owner: Prioriza las caracteristicas y funcionalidades a implementar y se asegura de que el equipo este trabajando en tareas adecuadas. </li>
             <li>Scrum Master: Lidera los equipos garantizando que se sigan las practivas y principios de Scrum.</li>
             <li>Develoment Team: Miembros del equipo que se encargan de implementar las caracteristicas y funcionalidades del producto.</li>
         </ul>
     </li>
-    <li>Itil: Metodología para atender a los clientes de una manera enfocada a el desarrollo de un  servicio ien ontrolado y de la manera mas eficiente. </li>
+    <li><b>Itil:</b> Metodología para atender a los clientes de una manera enfocada a el desarrollo de un  servicio ien ontrolado y de la manera mas eficiente. </li>
 </ul>
 
 # CLOUD 
@@ -20,9 +20,9 @@ Servicio de infraestructura y almacenamiento remoto que permite a los usuarios a
 
 ## AWS
 <ul>
-    <li>Amazon Virtual Private Cloud (VPC): Es un servicio de computación en la nube comercial que brinda a los usuarios una nube privada virtual, ofreciendo un control total sobre su entorno de red virtual, incluida la colocación de recursos, la conectividad y la seguridad.</li>
+    <li><b>Amazon Virtual Private Cloud (VPC):</b> Es un servicio de computación en la nube comercial que brinda a los usuarios una nube privada virtual, ofreciendo un control total sobre su entorno de red virtual, incluida la colocación de recursos, la conectividad y la seguridad.</li>
 
- <li> Amazon RDS (Relational Database Service)
+ <li><b> Amazon RDS (Relational Database Service)</b>
     Servicio web que permite crear, configurar y gestionar una base de datos relacional basada en la infraestructura en la nube de Amazon Web Services (AWS). 
 
 <p>Entre las principales ventajas de Amazon RDS como base de datos en la nube está la posibilidad para los clientes de tener su información almacenada en la propia infraestructura de Amazon, permitiendo al usuario olvidarse de su mantenimiento y centrarse únicamente en las labores de gestión interna de datos. 
@@ -32,16 +32,16 @@ Servicio de infraestructura y almacenamiento remoto que permite a los usuarios a
 
 # PROGRAMAS
 <ul>
-<li>Programa Standalone --> programa que puede trabajar de manera autónoma, es decir, que se puede instalar y ejecutar, o simplemente ejecutar, en un sistema sin necesidad de nada más.
+<li><b>Programa Standalone --></b> programa que puede trabajar de manera autónoma, es decir, que se puede instalar y ejecutar, o simplemente ejecutar, en un sistema sin necesidad de nada más.
 
 </li>
 </ul>
 
 # SERVIDORES
 <ul>
-<li>wildfly--> anteriormente conocido como JBoss AS, o simplemente JBoss, es un servidor de aplicaciones Java EE de código abierto implementado en Java puro, más concretamente la especificación Java EE. Al estar basado en Java, JBoss puede ser utilizado en cualquier sistema operativo para el que esté disponible la máquina virtual de Java. JBoss Inc., empresa fundada por Marc Fleury y que desarrolló inicialmente JBoss, fue adquirida por Red Hat en abril del 2006. En febrero de 2007, Marc Fleury deja Red Hat.
+<li><b>wildfly--></b> anteriormente conocido como JBoss AS, o simplemente JBoss, es un servidor de aplicaciones Java EE de código abierto implementado en Java puro, más concretamente la especificación Java EE. Al estar basado en Java, JBoss puede ser utilizado en cualquier sistema operativo para el que esté disponible la máquina virtual de Java. JBoss Inc., empresa fundada por Marc Fleury y que desarrolló inicialmente JBoss, fue adquirida por Red Hat en abril del 2006. En febrero de 2007, Marc Fleury deja Red Hat.
 </li>
-<li>Jboss AS --> primer servidor de aplicaciones de código abierto, preparado para la producción y certificado J2EE 1.4, disponible en el mercado, ofreciendo una plataforma de alto rendimiento para aplicaciones de e-business. Combinando una arquitectura orientada a servicios SOA, con una licencia GNU de código abierto, JBoss AS puede ser descargado, utilizado, incrustado y distribuido sin restricciones por la licencia.
+<li><b>Jboss AS --></b> primer servidor de aplicaciones de código abierto, preparado para la producción y certificado J2EE 1.4, disponible en el mercado, ofreciendo una plataforma de alto rendimiento para aplicaciones de e-business. Combinando una arquitectura orientada a servicios SOA, con una licencia GNU de código abierto, JBoss AS puede ser descargado, utilizado, incrustado y distribuido sin restricciones por la licencia.
 
 Las características destacadas de JBoss incluyen :
 
@@ -53,26 +53,24 @@ Flexibilidad consistente
 Servicios del middleware para cualquier objeto de Java.
 Soporte completo para JMX.
 </li>
-<li>Back End --> interior de las aplicaciones que viven en el servidor y al que a menudo se le denomina “el lado del servidor”.
+<li><b>Back End --></b> interior de las aplicaciones que viven en el servidor y al que a menudo se le denomina <i>“el lado del servidor”.</i>
 
 El back end del sitio web consiste en un servidor, una aplicación y una base de datos. Se toman los datos, se procesa la información y se envía al usuario.  Los desarrolladores de Front end y Back end suelen trabajar juntos para que todo funcione correctamente.
 </li>
-<li>Front End --> parte de una aplicación que interactúa con los usuarios, es conocida como el lado del cliente. Básicamente es todo lo que vemos en la pantalla cuando accedemos a un sitio web o aplicación: tipos de letra, colores, adaptación para distintas pantallas(RWD), los efectos del ratón, teclado, movimientos, desplazamientos, efectos visuales…
+<li><b>Front End --></b> parte de una aplicación que interactúa con los usuarios, es conocida como el lado del cliente. Básicamente es todo lo que vemos en la pantalla cuando accedemos a un sitio web o aplicación: tipos de letra, colores, adaptación para distintas pantallas(RWD), los efectos del ratón, teclado, movimientos, desplazamientos, efectos visuales…
 </li>
 </ul>
 
 # CERTIFICADOS
 <ul>
-<li><ul>
 <li><b>wildfly--></b> anteriormente conocido como JBoss AS, o simplemente JBoss, es un servidor de aplicaciones Java EE de código abierto implementado en Java puro, más concretamente la especificación Java EE. Al estar basado en Java, JBoss puede ser utilizado en cualquier sistema operativo para el que esté disponible la máquina virtual de Java. JBoss Inc., empresa fundada por Marc Fleury y que desarrolló inicialmente JBoss, fue adquirida por Red Hat en abril del 2006. En febrero de 2007, Marc Fleury deja Red Hat.
-</li>
 </li>
 </ul>
 
 
 ## Middleware
 <ul>
-    <li>El término middleware se refiere al sistema de software que ofrece funciones y servicios de nube comunes para las aplicaciones, de modo que los desarrolladores y los equipos de operaciones puedan diseñarlas e implementarlas con mayor eficiencia. Además, permite conectar las aplicaciones, los datos y los usuarios. By RedHat.</li>
+    <li>El término <i>middleware</i> se refiere al sistema de software que ofrece funciones y servicios de nube comunes para las aplicaciones, de modo que los desarrolladores y los equipos de operaciones puedan diseñarlas e implementarlas con mayor eficiencia. Además, permite conectar las aplicaciones, los datos y los usuarios. By RedHat.</li>
 </ul>
 
 
@@ -101,14 +99,14 @@ La cultura DevOps es una forma de trabajo en equipo entre desarrolladores (Dev) 
 # SOFTWARE
 <ul> 
 
-<li> Mural
+<li><b> Mural</b>
     Es un sistema que ofrece un espacio de trabajo compartido, en el cual colaborar con equipo o guiarlo se vuelve más sencillo. Facilitando la mejora de las habilidades colectivas a la vez que se consigue un progreso rápido sobre un proyecto.
 </li>
 
-<li>GIT
+<li><b>GIT</b>
     Es un gestor de repositorios, permite trabajar en proyectos de forma colaborativa. Se puede hacer un seguimiento de los cambios, también permite gestionar y fusionar las versiones del código.
 </li>
-<li>Terraform
+<li><b>Terraform</b>
     Software de Infraestructura como código (IaC), permite definir y configurar la infraestructura de un centro de datos en un lenguaje de alto nivel haciendo un plan de ejecución para desplegar la infraestructura.
 </li>
 </ul>

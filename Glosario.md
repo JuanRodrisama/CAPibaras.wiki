@@ -1,4 +1,4 @@
-## METODOLOGIAS
+# METODOLOGIAS
 <ul>
     <li>Agile: Metodología de trabajo que se centra en responder a las necesidades y que van surgiendo sobre la marcha en lugar de tener un trabajo fijo y detallado. Se realizan entregas en periodos regulares llamados "Sprints"  lo que permite al equipo ajustar su trabajo con a las necesidades. Los diferentes roles que podemos encontrar en una metodología Agile son:
         <ul>
@@ -10,7 +10,7 @@
     <li>Itil: Metodología para atender a los clientes de una manera enfocada a el desarrollo de un servicio ien ontrolado y de la manera mas eficiente. </li>
 </ul>
 
-## CLOUD 
+# CLOUD 
 Servicio de infraestructura y almacenamiento remoto que permite a los usuarios acceder a recursos informaticos en línea en lugar de alojarlos en sus propios servidores. Los 3 servicios que pueden ofrecer son:
 <ul>
     <li>Infraestructura como servicio (IaaS): Proporciona acceso a los servidores, tienen mayor control sobre la configuración de la infraestructura.</li>
@@ -18,10 +18,17 @@ Servicio de infraestructura y almacenamiento remoto que permite a los usuarios a
     <li>Software como servicio (SaaS): Proporciona a los usuarios acceso a las aplicaciones y software a traves de internet sin tener que instalar ningun programa en local.</li>
 </ul>
 
-### AWS
+## AWS
 <ul>
     <li>Amazon Virtual Private Cloud (VPC): Es un servicio de computación en la nube comercial que brinda a los usuarios una nube privada virtual, ofreciendo un control total sobre su entorno de red virtual, incluida la colocación de recursos, la conectividad y la seguridad.</li>
+
+ <li> Amazon RDS (Relational Database Service)
+Servicio web que permite crear, configurar y gestionar una base de datos relacional basada en la infraestructura en la nube de Amazon Web Services (AWS).
+
+Entre las principales ventajas de Amazon RDS como base de datos en la nube está la posibilidad para los clientes de tener su información almacenada en la propia infraestructura de Amazon, permitiendo al usuario olvidarse de su mantenimiento y centrarse únicamente en las labores de gestión interna de datos. </li>
 </ul>
+
+
 
 ### Middleware
 <ul>
@@ -57,11 +64,6 @@ Es un sistema que ofrece un espacio de trabajo compartido, en el cual colaborar 
 
 ## Terraform
 Software de Infraestructura como código (IaC), permite definir y configurar la infraestructura de un centro de datos en un lenguaje de alto nivel haciendo un plan de ejecución para desplegar la infraestructura.
-
-## Amazon RDS (Relational Database Service)
-Servicio web que permite crear, configurar y gestionar una base de datos relacional basada en la infraestructura en la nube de Amazon Web Services (AWS).
-
-Entre las principales ventajas de Amazon RDS como base de datos en la nube está la posibilidad para los clientes de tener su información almacenada en la propia infraestructura de Amazon, permitiendo al usuario olvidarse de su mantenimiento y centrarse únicamente en las labores de gestión interna de datos.
 
 ## Infraestructura como código (IaS)
 Es el aprovisionamiento de la Infraestructura a través de un software para obtener entornos consistentes y predecibles.

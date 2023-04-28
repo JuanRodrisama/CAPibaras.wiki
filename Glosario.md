@@ -11,6 +11,11 @@ Servicio de infraestructura y almacenamiento remoto que permite a los usuarios a
 <li>Amazon Virtual Private Cloud (VPC): Es un servicio de computación en la nube comercial que brinda a los usuarios una nube privada virtual, ofreciendo un control total sobre su entorno de red virtual, incluida la colocación de recursos, la conectividad y la seguridad.</li>
 </ul>
 
+### Middleware
+
+<li>El término middleware se refiere al sistema de software que ofrece funciones y servicios de nube comunes para las aplicaciones, de modo que los desarrolladores y los equipos de operaciones puedan diseñarlas e implementarlas con mayor eficiencia. Además, permite conectar las aplicaciones, los datos y los usuarios. By RedHat.</li>
+
+
 ## SLA
 Compromiso de tiempo en atender y arreglar un incidente.
 

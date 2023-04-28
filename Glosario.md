@@ -36,26 +36,26 @@ Servicio de infraestructura y almacenamiento remoto que permite a los usuarios a
 </ul>
 
 
-## SLA
+# SLA
 Compromiso de tiempo en atender y arreglar un incidente.
 
 
 
-## Service Delivery Manager (SDM)
+# Service Delivery Manager (SDM)
 Rol en la empresa con contacto directo con el cliente y gestiona a interacción con este. Encargado de gestionar y coordinar la entrega de servicios.
 
-## Operation Leader (OP)
+# Operation Leader (OP)
 Concentra la parte operativa y tiene relación con el cliente y relacion directa con el SDM.
 
-## Team Leader (TL)
+# Team Leader (TL)
 Rol que coordina un equipo de trabajo en la realización de tareas.
 
-## SAP (Sistemas, Aplicaciones y Productos para el Procesamiento de Datos)
+# SAP (Sistemas, Aplicaciones y Productos para el Procesamiento de Datos)
 Sap es un software de gestión para empresas que enlaza todas las patas de una empresa.
 
 
 
-## DevOps
+# DevOps
 La cultura DevOps es una forma de trabajo en equipo entre desarrolladores (Dev) y operaciones(Ops) que se enfoca en la mejora continua y la colaboración para mejorar la eficiencia en el desarrollo y la entrega de software.
 
 # SOFTWARE
@@ -73,7 +73,7 @@ La cultura DevOps es una forma de trabajo en equipo entre desarrolladores (Dev) 
 </li>
 </ul>
 
-## Infraestructura como código (IaS)
+# Infraestructura como código (IaS)
 Es el aprovisionamiento de la Infraestructura a través de un software para obtener entornos consistentes y predecibles.
 
 

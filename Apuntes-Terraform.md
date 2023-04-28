@@ -1,4 +1,4 @@
-<h2>COMANDOS DE INICIALIZACION DEL DIRECTORIO DE TRABAJO<h2>
+<h2>COMANDOS DE INICIALIZACION DEL DIRECTORIO DE TRABAJO</h2>
 <ul>
 <li><code>terraform -help </code>: Despliega las opciones de Terraform.</li>
 <li><code>terraform init </code>: Descarga el directorio, descarga los proveedores</li>

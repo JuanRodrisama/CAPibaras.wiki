@@ -22,4 +22,9 @@ Se han añadido nuevos términos al glosario.
 Se han añadido apuntes de Terraform.
 
 02/04/2023 - Juan Rodríguez García - San Pedro
+
 Se siguió rellenando el glosario con nuevos términos. Se siguió estudiando Terraform y Git y se realizaron las entrevistas personales.
+
+03/04/2023 - Adrián Naves
+
+Hemos empezado con la tarea de Terraform creando la estructura para tenerlo organizado.

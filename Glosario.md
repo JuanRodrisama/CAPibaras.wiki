@@ -8,6 +8,19 @@
         </ul>
     </li>
     <li><b>Itil:</b> Metodología para atender a los clientes de una manera enfocada a el desarrollo de un  servicio ien ontrolado y de la manera mas eficiente. </li>
+    <li><b>ROI --></b> retorno de la inversión.
+    <li><b>RPO(Recovery Point Objective) --></b>Se refiere al volumen de datos en riesgo de pérdida que la organización considera tolerable.determina el objetivo de posible pérdida máxima de datos introducidos desde el último backup, hasta la caída del sistema, y no depende del tiempo de recuperación
+</li>
+<li><b>RTO(Recovery Time Objective) --></b> el tiempo durante el cual una organización pueda tolerar la falta de funcionamiento de sus aplicaciones y la caída de nivel de servicio asociada, sin afectar a la continuidad del negocio.
+</li>
+<li><b>LUN (logical unit number) --></b>
+dirección para una unidad de disco duro y por extensión, el disco en sí mismo. El término es originario del protocolo SCSI como una forma de diferenciar unidades de disco individuales dentro de un bus SCSI tal que un array de discos.
+
+</li>
+<li><b>Deduplicación --></b>
+proceso que elimina las copias excesivas de los datos y reduce significativamente los requisitos de capacidad de almacenamiento.
+Se puede ejecutar como un proceso inline a medida que los datos se escriben en el sistema de almacenamiento y/o como un proceso en segundo plano para eliminar los duplicados después de escribir los datos en el disco.
+</li>
 </ul>
 
 # CLOUD 

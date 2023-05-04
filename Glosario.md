@@ -127,17 +127,19 @@ La cultura DevOps es una forma de trabajo en equipo entre desarrolladores (Dev) 
 # Infraestructura como código (IaS)
 Es el aprovisionamiento de la Infraestructura a través de un software para obtener entornos consistentes y predecibles.
 
-# Red de Área de Almacenamiento "Storage Area Network"(SAN)
+# BackUp
+## Red de Área de Almacenamiento "Storage Area Network"(SAN)
 Red de alta velocidad independiente y dedicada que interconecta y suministra depósitos compartidos de dispositivos de almacenamiento a varios servidores.
 
-# Recovery Point Objetive (RPO)
+## Recovery Point Objetive (RPO)
 Se refiere al volumen de datos en riesgo de pérdida que la organización considera soportable.
 
-# Recovery Time Objective (RTO)
+## Recovery Time Objective (RTO)
 Tiempo durante el cual una organización pueda tolerar la falta de funcionamieto de sus aplicaciones y la caída de nivel de servicio sin afectar a la continuidad del negocio.
 
-# Deduplicación
+## Deduplicación
 Proceso que elimina las copias excesivsa de los datos y reduce significativamente los requisitos de capacidad de almacenamiento.
 
-# Zona Desmilitarizada (DMZ)
+# REDES
+## Zona Desmilitarizada (DMZ)
 Zona de red montada entre internet y la red interna, generalmente expuesta a internet. 

@@ -139,3 +139,5 @@ Tiempo durante el cual una organización pueda tolerar la falta de funcionamieto
 # Deduplicación
 Proceso que elimina las copias excesivsa de los datos y reduce significativamente los requisitos de capacidad de almacenamiento.
 
+# Zona Desmilitarizada (DMZ)
+Zona de red montada entre internet y la red interna, generalmente expuesta a internet. 

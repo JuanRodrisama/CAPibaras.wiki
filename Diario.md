@@ -28,3 +28,7 @@ Se siguió rellenando el glosario con nuevos términos. Se siguió estudiando Te
 03/05/2023 - Adrián Naves
 
 Hemos empezado con la tarea de Terraform creando la estructura para tenerlo organizado.
+
+04/05/2023 - Andre
+
+Hoy hemos empezado a repartirnos el trabajo de Terraform, trabajando un módulo cada uno, creando las variables, y asi ver cómo nos encontramos con esta nueva herramienta.

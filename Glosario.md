@@ -139,5 +139,3 @@ Tiempo durante el cual una organización pueda tolerar la falta de funcionamieto
 # Deduplicación
 Proceso que elimina las copias excesivsa de los datos y reduce significativamente los requisitos de capacidad de almacenamiento.
 
-# Fibra oscura
-Circuitos de fibra óptia que han sido desplegados por alguna empresa y no están siendo utilizados.

@@ -32,3 +32,7 @@ Hemos empezado con la tarea de Terraform creando la estructura para tenerlo orga
 04/05/2023 - Andre
 
 Hoy hemos empezado a repartirnos el trabajo de Terraform, trabajando un módulo cada uno, creando las variables, y asi ver cómo nos encontramos con esta nueva herramienta.
+
+05/05/2023 - Dani
+
+Empezamos con la daily meeting, luego con el trabjo con cursos de git, terraform e inglés y samu dio charla sobre empresas grandes y pequeñas

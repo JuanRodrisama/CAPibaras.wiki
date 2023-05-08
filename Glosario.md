@@ -110,7 +110,7 @@ Sap es un software de gestión para empresas que enlaza todas las patas de una e
 La cultura DevOps es una forma de trabajo en equipo entre desarrolladores (Dev) y operaciones(Ops) que se enfoca en la mejora continua y la colaboración para mejorar la eficiencia en el desarrollo y la entrega de software.
 <ul> 
 <li><b>PLAN</b></li>
-    <li><b>TEAMS(trabajo en equipo):</b>plataforma de comunicación y colaboración que facilita la integración de participantes. Puedes hacer uso de chats, reuniones, llamadas, grupos de trabajo, compartir recursos, controlar accesos al correo electrónico, es compatible con el trabajo en remoto y muy fácil de utilizar.
+    <li><b>TEAMS:</b>plataforma de comunicación y colaboración que facilita la integración de participantes. Puedes hacer uso de chats, reuniones, llamadas, grupos de trabajo, compartir recursos, controlar accesos al correo electrónico, es compatible con el trabajo en remoto y muy fácil de utilizar.
 </li>
     <li><b>Kanban Board </b>herramienta ágil de gestión de proyectos diseñada para ayudar a visualizar el trabajo, limitar el trabajo en curso y maximizar la eficiencia (o el flujo).
 </li>

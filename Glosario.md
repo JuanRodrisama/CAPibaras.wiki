@@ -81,7 +81,7 @@ El back end del sitio web consiste en un servidor, una aplicación y una base de
 </ul>
 
 
-## Middleware
+## MIDDLEWARE
 <ul>
     <li>El término <i>middleware</i> se refiere al sistema de software que ofrece funciones y servicios de nube comunes para las aplicaciones, de modo que los desarrolladores y los equipos de operaciones puedan diseñarlas e implementarlas con mayor eficiencia. Además, permite conectar las aplicaciones, los datos y los usuarios. By RedHat.</li>
 </ul>
@@ -108,7 +108,29 @@ Sap es un software de gestión para empresas que enlaza todas las patas de una e
 
 # DevOps
 La cultura DevOps es una forma de trabajo en equipo entre desarrolladores (Dev) y operaciones(Ops) que se enfoca en la mejora continua y la colaboración para mejorar la eficiencia en el desarrollo y la entrega de software.
-
+<ul> 
+<li><b>PLAN</b></li>
+    <li><b>TEAMS(trabajo en equipo):</b>plataforma de comunicación y colaboración que facilita la integración de participantes. Puedes hacer uso de chats, reuniones, llamadas, grupos de trabajo, compartir recursos, controlar accesos al correo electrónico, es compatible con el trabajo en remoto y muy fácil de utilizar.
+</li>
+    <li><b>Kanban Board </b>herramienta ágil de gestión de proyectos diseñada para ayudar a visualizar el trabajo, limitar el trabajo en curso y maximizar la eficiencia (o el flujo).
+</li>
+<li><b>Redmine</b> herramienta multiplataforma con licencia GNU para la gestión y planificación de proyectos. Se trata de una solución altamente configurable que se adapta a cualquier tipo de empresa o proyecto.
+</li>
+<li><b>CODIGO</b>
+<li><b>visual studio code(microsoft)</b>editor de código moderno y gratuito, que puede ser utilizado en múltiples plataformas y soporta una gran variedad de lenguajes de programación.
+</li>
+<li><b>eclipse(java)</b>entorno de desarrollo software multi-lenguaje construido alrededor de un workspace al que pueden incluirse un gran número de plug-ins que proporcionan funcionalidades concretas relacionadas con lenguajes específicos o con la interacción con otras herramientas implicadas en el desarrollo de una aplicación.
+</li>
+<li><b>jetbrain goland</b> aplicación web basada en servidor escrita en Java. TeamCity es un software comercial patentado con una licencia Freemium para hasta 20 configuraciones de compilación y tres agentes de compilación gratuitos.</li>
+</li>
+<li><b>BUILD</b</li>
+    <li><b>gradle(java)</b> paquete de herramientas de compilación avanzadas, para automatizar y administrar el proceso de compilación y, al mismo tiempo, definir configuraciones de compilación personalizadas y flexibles.
+</li>
+<li><b>apache maven</b>herramienta de gestión de proyectos que se utiliza para gestión de dependencias, como herramienta de compilación e incluso como herramienta de documentación. Es de código abierto y gratuita. Aunque se puede utilizar con diversos lenguajes 
+</li>
+<li><b>TEST/b</li>
+    <li><b>selenium(java)</b>conjunto de utilidades que facilita la labor de obtener juegos de pruebas para aplicaciones web. Para ello nos permite grabar, editar y depurar casos de prueba, que podrán ser ejecutados de forma automática e iterativa posteriormente.</li>
+</ul>
 # SOFTWARE
 <ul> 
 

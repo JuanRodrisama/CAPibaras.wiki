@@ -1,3 +1,4 @@
+<body>
 	<table>
 		<tr>
 			<th>Debilidades</th>
@@ -30,3 +31,4 @@
 			<td>Descubrir las habilidades personales de cada miembro del grupo.</td>
 		</tr>
 	</table>
+</body>

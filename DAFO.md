@@ -1,10 +1,10 @@
 <body>
 	<table>
 		<tr>
-			<th>Debilidades</th>
-			<th>Amenazas</th>
-			<th>Fortalezas</th>
-			<th>Oportunidades</th>
+			<th>DEBILIDADES</th>
+			<th>AMENAZAS</th>
+			<th>FORTALEZAS</th>
+			<th>OPORTUNIDADES</th>
 		</tr>
 		<tr>
 			<td>Falta de iniciativa por algunos integrantes.</td>

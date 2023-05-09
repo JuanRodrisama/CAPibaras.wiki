@@ -30,5 +30,17 @@
 			<td>Diligentes.</td>
 			<td>Descubrir las habilidades personales de cada miembro del grupo.</td>
 		</tr>
+		<tr>
+			<td></td>
+			<td></td>
+			<td>Energía positiva por parte de la generación joven del equipo.</td>
+			<td></td>
+		</tr>
+		<tr>
+			<td></td>
+			<td></td>
+			<td>Solidaridad a la hora de formar a los demas.</td>
+			<td></td>
+		</tr>
 	</table>
 </body>

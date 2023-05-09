@@ -1,7 +1,3 @@
-<html>
-<head>
-	<title>DAFO</title>
-</head>
 <body>
 	<table>
 		<tr>

@@ -40,3 +40,8 @@ Empezamos con la daily meeting, luego con el trabjo con cursos de git, terraform
 08/05/2023 - Dani
 
 Empezamos con la daily meeting, luego Nerea nos puso un video sobre la inclusion en un entorno laboral luego estuvimos con cursos, después dimos una charla de devops y finalizamos con el feedback.
+
+<b>09/05/2023</b> - M.A.S
+
+Martes, 9 de mayo. Hemos trabajado en equipo en una análisis interno, desarrollando nuestro conocimiento individual y poniendo en común las fortalezas,debilidades,oportunidades y amenazas que nos afectan,externa e internamente.
+Más tarde, trabajo individual,adelantando tareas. Charla de Jorge respecto a la gestión de equipo.

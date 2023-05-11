@@ -1,8 +1,6 @@
-<h2>Apuntes resumidos de Python</h2>
-
 <p>Python es un lenguaje de programación interpretado, dinámico y de alto nivel. Fue creado por Guido van Rossum a principios de los 90 y su última versión estable es Python 3.</p>
 
-<h3>Imprimir texto en la consola</h3>
+# <h3>Imprimir texto en la consola
 
 <p>Para imprimir texto en la consola se utiliza la función <code>print()</code>. Por ejemplo:</p>
 

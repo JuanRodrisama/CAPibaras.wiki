@@ -33,6 +33,29 @@ print(type(nombre))  # &lt;class 'str'>
 print(type(es_valido))  # &lt;class 'bool'>
 </code></pre>
 
+<h3>Conversiones de tipos de datos</h3>
+<p>En Python, es posible convertir valores de un tipo de datos a otro utilizando las funciones incorporadas <code>int()</code>, <code>float()</code> y <code>str()</code>. Por ejemplo, para convertir un valor de tipo <code>str</code> a <code>int</code>, se puede utilizar la función <code>int()</code>. Por ejemplo:</p>
+<pre><code class="language-python">
+numero_str = "123"
+numero_int = int(numero_str)
+print(numero_int)  # 123
+</code></pre>
+<p>También se puede utilizar la conversión de tipo en combinación con la entrada del usuario para asegurarse de que el valor introducido por el usuario sea un número entero. Por ejemplo:</p>
+<pre><code class="language-python">
+entrada_usuario = input("Introduce un número entero: ")
+numero_int = int(entrada_usuario)
+print(numero_int)
+</code></pre>
+<p>Es importante tener en cuenta que si el valor introducido por el usuario no se puede convertir a un número entero, se producirá un error de tipo. Para evitar esto, se puede utilizar la función <code>try-except</code> para manejar el error de tipo. Por ejemplo:</p>
+<pre><code class="language-python">
+entrada_usuario = input("Introduce un número entero: ")
+try:
+    numero_int = int(entrada_usuario)
+    print(numero_int)
+except ValueError:
+    print("La entrada no es un número entero válido.")
+</code></pre>
+
 <h3>Uso de f-strings</h3>
 
 <p>Las f-strings son una forma sencilla y legible de incluir variables dentro de cadenas de texto. Para utilizarlas, se colocan las variables dentro de llaves <code>{}</code> dentro de una cadena de texto precedida por la letra f. Por ejemplo:</p>

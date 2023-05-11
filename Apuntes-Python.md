@@ -8,7 +8,7 @@
 print("Hola mundo!")
 </code></pre>
 
-<h3>Asignar valores a variables</h3>
+# Asignar valores a variables
 
 <p>Para asignar un valor a una variable se utiliza el operador <code>=</code>. Por ejemplo:</p>
 
@@ -35,7 +35,7 @@ print(type(nombre))  # &lt;class 'str'>
 print(type(es_valido))  # &lt;class 'bool'>
 </code></pre>
 
-<h3>Uso de f-strings</h3>
+# Uso de f-strings
 
 <p>Las f-strings son una forma sencilla y legible de incluir variables dentro de cadenas de texto. Para utilizarlas, se colocan las variables dentro de llaves <code>{}</code> dentro de una cadena de texto precedida por la letra f. Por ejemplo:</p>
 
@@ -52,7 +52,7 @@ print(saludo)
 Hola, mi nombre es Juan y tengo 30 años
 </code></pre>
 
-<h3>Operadores matemáticos</h3>
+# Operadores matemáticos
 <p>Python incluye varios operadores matemáticos incorporados, como suma (+), resta (-), multiplicación (*), división (/), división entera (//), módulo (%), raíz cuadrada (**0.5) y potencia (**). También se pueden utilizar paréntesis para agrupar operaciones. Por ejemplo:</p>
 <pre><code class="language-python">
 a = 10
@@ -68,7 +68,7 @@ print(a ** b)  # 1000
 print(a ** 0.5)  # 3.1622776601683795
 </code></pre>
 
-<h3>Redondeo de números</h3>
+# Redondeo de números
 <p>Python proporciona dos funciones incorporadas para el redondeo de números: round() y format(). La función round() se utiliza para redondear un número al entero más cercano, con la opción de especificar el número de dígitos decimales para redondear. Por ejemplo:</p>
 <pre><code class="language-python">
 x = 3.14159
@@ -85,7 +85,7 @@ print("{:.3f}".format(x))  # 3.142
 </code></pre>
 <p>En ambos casos, el número se redondeará al entero más cercano si el número de dígitos decimales es 0.</p>
 
-<h3>Búsqueda de caracteres o cadenas de caracteres en un string</h3>
+# Búsqueda de caracteres o cadenas de caracteres en un string
 <p>En Python, es posible buscar la posición de un caracter o cadena de caracteres dentro de un string utilizando el método <code>index()</code>. Este método devuelve el índice de la primera aparición de la cadena de caracteres buscada en el string. Por ejemplo:</p>
 <pre><code class="language-python">
 texto = "Python es un lenguaje de programación popular."
@@ -105,7 +105,7 @@ posicion = texto.rindex("o")
 print(posicion)  # 44
 </code></pre>
 
-<h3>Extracción de subcadenas de un string mediante slicing</h3>
+# Extracción de subcadenas de un string mediante slicing
 <p>En Python, es posible extraer una subcadena de un string utilizando la técnica de slicing o rebanado. El slicing permite seleccionar una porción del string especificando un índice de inicio, un índice de fin y un paso. Por ejemplo:</p>
 <pre><code class="language-python">
 saludo = "Hola Mundo"

@@ -1,3 +1,7 @@
+<h2>Apuntes resumidos de Python</h2>
+
+<p>Python es un lenguaje de programación interpretado, dinámico y de alto nivel. Fue creado por Guido van Rossum a principios de los 90 y su última versión estable es Python 3.</p>
+
 <h3>Imprimir texto en la consola</h3>
 
 <p>Para imprimir texto en la consola se utiliza la función <code>print()</code>. Por ejemplo:</p>
@@ -33,20 +37,6 @@ print(type(nombre))  # &lt;class 'str'>
 print(type(es_valido))  # &lt;class 'bool'>
 </code></pre>
 
-<h3>Conversiones de tipos de datos</h3>
-<p>En Python, es posible convertir valores de un tipo de datos a otro utilizando las funciones incorporadas <code>int()</code>, <code>float()</code> y <code>str()</code>. Por ejemplo, para convertir un valor de tipo <code>str</code> a <code>int</code>, se puede utilizar la función <code>int()</code>. Por ejemplo:</p>
-<pre><code class="language-python">
-numero_str = "123"
-numero_int = int(numero_str)
-print(numero_int)  # 123
-</code></pre>
-<p>También se puede utilizar la conversión de tipo en combinación con la entrada del usuario para asegurarse de que el valor introducido por el usuario sea un número entero. Por ejemplo:</p>
-<pre><code class="language-python">
-entrada_usuario = input("Introduce un número entero: ")
-numero_int = int(entrada_usuario)
-print(numero_int)
-</code></pre>
-
 <h3>Uso de f-strings</h3>
 
 <p>Las f-strings son una forma sencilla y legible de incluir variables dentro de cadenas de texto. Para utilizarlas, se colocan las variables dentro de llaves <code>{}</code> dentro de una cadena de texto precedida por la letra f. Por ejemplo:</p>
@@ -54,7 +44,6 @@ print(numero_int)
 <pre><code class="language-python">
 nombre = "Juan"
 edad = 30
-
 saludo = f"Hola, mi nombre es {nombre} y tengo {edad} años"
 print(saludo)
 </code></pre>
@@ -97,6 +86,67 @@ print("{:.2f}".format(x))  # 3.14
 print("{:.3f}".format(x))  # 3.142
 </code></pre>
 <p>En ambos casos, el número se redondeará al entero más cercano si el número de dígitos decimales es 0.</p>
+
+<h3>Búsqueda de caracteres o cadenas de caracteres en un string</h3>
+<p>En Python, es posible buscar la posición de un caracter o cadena de caracteres dentro de un string utilizando el método <code>index()</code>. Este método devuelve el índice de la primera aparición de la cadena de caracteres buscada en el string. Por ejemplo:</p>
+<pre><code class="language-python">
+texto = "Python es un lenguaje de programación popular."
+posicion = texto.index("lenguaje")
+print(posicion)  # 15
+</code></pre>
+<p>También es posible especificar un índice de inicio y un índice de fin para restringir la búsqueda a una subcadena del string. Las apariciones antes del índice de inicio y después del índice de fin se ignoran. Por ejemplo:</p>
+<pre><code class="language-python">
+texto = "Python es un lenguaje de programación popular."
+posicion = texto.index("lenguaje", 10, 25)
+print(posicion)  # 15
+</code></pre>
+<p>También es posible buscar la posición de la última aparición de la cadena de caracteres buscada en el string utilizando el método <code>rindex()</code>. Este método funciona de la misma manera que <code>index()</code>, pero busca en sentido inverso desde el final del string. Por ejemplo:</p>
+<pre><code class="language-python">
+texto = "Python es un lenguaje de programación popular."
+posicion = texto.rindex("o")
+print(posicion)  # 44
+</code></pre>
+
+<h3>Extracción de subcadenas de un string mediante slicing</h3>
+<p>En Python, es posible extraer una subcadena de un string utilizando la técnica de slicing o rebanado. El slicing permite seleccionar una porción del string especificando un índice de inicio, un índice de fin y un paso. Por ejemplo:</p>
+<pre><code class="language-python">
+saludo = "Hola Mundo"
+subcadena = saludo[2:6]
+print(subcadena)  # "la_M"
+</code></pre>
+<p>En este ejemplo, la subcadena seleccionada comienza en el índice 2 ("l") y finaliza en el índice 6 ("M"), incluyendo ambos índices. El paso es 1 por defecto, lo que significa que se seleccionan los caracteres consecutivos en el rango especificado.</p>
+<p>También es posible especificar un paso para seleccionar caracteres no consecutivos. Por ejemplo:</p>
+<pre><code class="language-python">
+saludo = "Hola Mundo"
+subcadena = saludo[::2]
+print(subcadena)  # "Hl ud"
+</code></pre>
+<p>En este ejemplo, el paso es 2, lo que significa que se seleccionan los caracteres cada dos posiciones. Esto produce la subcadena "Hl ud". Si se quisieran seleccionar los caracteres cada tres posiciones, el paso sería 3:</p>
+<pre><code class="language-python">
+saludo = "Hola Mundo"
+subcadena = saludo[::3]
+print(subcadena)  # "Hau"
+</code></pre>
+<p>Es importante tener en cuenta que los índices de inicio y fin pueden ser negativos, lo que significa que se cuentan desde el final del string. Por ejemplo, el último caracter de un string tiene un índice de -1:</p>
+<pre><code class="language-python">
+saludo = "Hola Mundo"
+ultimo_caracter = saludo[-1]
+print(ultimo_caracter)  # "o"
+</code></pre>
+<p>Con los índices negativos también se pueden seleccionar subcadenas desde el final del string. Por ejemplo, para seleccionar los últimos cuatro caracteres de un string:</p>
+<pre><code class="language-python">
+saludo = "Hola Mundo"
+subcadena = saludo[-4:]
+print(subcadena)  # "undo"
+</code></pre>
+<p>En este ejemplo, el índice de inicio es -4 y el índice de fin se omite, lo que significa que se seleccionan todos los caracteres hasta el final del string.</p>
+<p>En Python, es posible invertir el orden de un string utilizando el slicing con un paso negativo. Por ejemplo:</p>
+<pre><code class="language-python">
+saludo = "Hola Mundo"
+inverso = saludo[::-1]
+print(inverso)  # "odnuM aloH"
+</code></pre>
+<p>En este ejemplo, el slicing comienza desde el principio del string (índice 0) y se seleccionan todos los caracteres hasta el final (índice -1), pero con un paso negativo (-1). Esto produce el string "odnuM aloH", que es el string original invertido.</p>
 
 <h3>Condicionales</h3>
 

@@ -16,7 +16,7 @@ print("Hola mundo!")
 x = 10
 </code></pre>
 
-<h3>Tipos de datos</h3>
+# Tipos de datos
 
 <p>Python tiene varios tipos de datos incorporados, como enteros (<code>int</code>), flotantes (<code>float</code>), cadenas de texto (<code>str</code>) y booleanos (<code>bool</code>), entre otros. Por ejemplo:</p>
 

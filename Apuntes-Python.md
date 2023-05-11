@@ -149,14 +149,14 @@ print(inverso)  # "odnuM aloH"
 # Métodos de strings en Python
 <p> En Python, las cadenas de texto son un tipo de dato muy importante, y para trabajar con ellas existen una gran variedad de métodos útiles que nos permiten manipularlas y extraer información de ellas. A continuación, se presentan algunos de los métodos más comunes:</p>
 ## Métodos de análisis
-### count
+<h3>count</h3>
 <p> Este método nos permite contar el número de veces que aparece una subcadena en una cadena dada:</p>
 <pre><code class="language-python">
 texto = "¡Hola mundo! Hola amigos."
 conteo = texto.count("Hola")
 print(conteo) # Salida: 2
 </code></pre>
-### find e index
+<h3>find e index</h3>
 <p> Ambos métodos nos permiten encontrar la posición de la primera aparición de una subcadena en una cadena dada. La diferencia entre ellos es que <code>find</code> devuelve <code>-1</code> si la subcadena no se encuentra, mientras que <code>index</code> genera un error:</p>
 <pre><code class="language-python">
 texto = "¡Hola mundo! Hola amigos."
@@ -169,7 +169,7 @@ print(posicion1) # Salida: 0
 print(posicion2) # Salida: 5
 print(posicion3) # Salida: -1
 </code></pre>
-### rfind y rindex 
+<h3>rfind y rindex </h3>
 <p> Estos métodos funcionan de la misma forma que <code>find</code> e <code>index</code>, pero buscan la última aparición de la subcadena en lugar de la primera:</p>
 <pre><code class="language-python">
 texto = "¡Hola mundo! Hola amigos."

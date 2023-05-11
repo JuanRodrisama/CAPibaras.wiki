@@ -46,15 +46,6 @@ entrada_usuario = input("Introduce un número entero: ")
 numero_int = int(entrada_usuario)
 print(numero_int)
 </code></pre>
-<p>Es importante tener en cuenta que si el valor introducido por el usuario no se puede convertir a un número entero, se producirá un error de tipo. Para evitar esto, se puede utilizar la función <code>try-except</code> para manejar el error de tipo. Por ejemplo:</p>
-<pre><code class="language-python">
-entrada_usuario = input("Introduce un número entero: ")
-try:
-    numero_int = int(entrada_usuario)
-    print(numero_int)
-except ValueError:
-    print("La entrada no es un número entero válido.")
-</code></pre>
 
 <h3>Uso de f-strings</h3>
 

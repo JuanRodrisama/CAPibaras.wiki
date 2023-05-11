@@ -45,3 +45,10 @@ Empezamos con la daily meeting, luego Nerea nos puso un video sobre la inclusion
 
 Martes, 9 de mayo. Hemos trabajado en equipo en una análisis interno, desarrollando nuestro conocimiento individual y poniendo en común las fortalezas,debilidades,oportunidades y amenazas que nos afectan,externa e internamente.
 Más tarde, trabajo individual,adelantando tareas. Charla de Jorge respecto a la gestión de equipo.
+
+11/05/2023 - Viti
+
+Después de la daily seguimos haciendo teambuilding, desarrollando el vínculo entre los integrantes del grupo y siguiendo con el análisis DAFO, 
+posteriormente seguimos con los cursos de Python e inglés.
+Se han añadido apuntes de Python al glosario.
+

@@ -148,7 +148,7 @@ print(inverso)  # "odnuM aloH"
 
 # Métodos de strings en Python
 <p> En Python, las cadenas de texto son un tipo de dato muy importante, y para trabajar con ellas existen una gran variedad de métodos útiles que nos permiten manipularlas y extraer información de ellas. A continuación, se presentan algunos de los métodos más comunes:</p>
-## Métodos de búsqueda y conteo
+## Métodos de análisis
 ### count
 <p> Este método nos permite contar el número de veces que aparece una subcadena en una cadena dada:</p>
 <pre><code class="language-python">
@@ -163,7 +163,7 @@ texto = "¡Hola mundo! Hola amigos."
 posicion1 = texto.find("Hola")
 posicion2 = texto.index("mundo")
 posicion3 = texto.find("Python")
-#posicion4 = texto.index("Python") #Generaría un error
+posicion4 = texto.index("Python") Generaría un error
 
 print(posicion1) # Salida: 0
 print(posicion2) # Salida: 5
@@ -176,13 +176,13 @@ texto = "¡Hola mundo! Hola amigos."
 posicion1 = texto.rfind("Hola")
 posicion2 = texto.rindex("mundo")
 posicion3 = texto.rfind("Python")
-#posicion4 = texto.rindex("Python") #Generaría un error
+posicion4 = texto.rindex("Python") Generaría un error
 
 print(posicion1) # Salida: 13
 print(posicion2) # Salida: 5
 print(posicion3) # Salida: -1
 </code></pre>
-### startswitch y endswith
+### startswich y endswith
 <p> Estos métodos nos permiten comprobar si una cadena dada comienza o termina con una determinada subcadena:</p>
 <pre><code class="language-python">
 texto = "¡Hola mundo! Hola amigos."
@@ -192,12 +192,48 @@ termina_con_amigos = texto.endswith("amigos")
 print(empieza_con_hola) # Salida: False
 print(termina_con_amigos) # Salida: True
 </code></pre>
-## Métodos de validación
-<p> Estos métodos nos permiten comprobar si una cadena está compuesta únicamente por caracteres numéricos (<code>isdigit</code>), por dígitos decimales (<code>isdecimal</code>) o por caracteres alfanuméricos (<code>isalnum</code>):</p>
+### isdigit()
+<p>El método <code>isdigit()</code> determina si todos los caracteres de la cadena son dígitos, o pueden transformar números, incluidos aquellos correspondientes a lenguas orientales.</p>
 <pre><code class="language-python">
-num1 = "1234"
-num2 = "12.34"
-num3 = "12a34
+"abc123".isdigit()
+>>False
+</code></pre>
+### isnumeric()
+<p>El método <code>isnumeric()</code> determina si todos los caracteres de la cadena son números, incluye tambien caracteres de connotacion numérica que no necesariamente son dígitos.</p>
+<pre><code class="language-python">
+"abc123".isnumeric()
+>>True
+</code></pre>
+### isdecimal()
+<p>El método <code>isdecimal()</code> determina si todos los caracteres de la cadena son decimales; eso e, formados por dígitos del 0 al 9..</p>
+<pre><code class="language-python">
+"1234".isdecimal()
+>>True
+</code></pre>
+### isalnum()
+<p>El método <code>isalnum()</code> determina si todos los caracteres de la cadena son alfanuméricos.</p>
+<pre><code class="language-python">
+"abc123".isalnum()
+>>True
+</code></pre>
+### isalpha()
+<p>El método <code>isalpha()</code> determina si todos los caracteres de la cadena son alfabéticos.</p>
+<pre><code class="language-python">
+"abc123".isalpha()
+>>False
+</code></pre>
+### islower()
+<p>El método <code>islower()</code> determina si todos todos los caracteres de la cadena son minúsculas.</p>
+<pre><code class="language-python">
+"abcdef".islower()
+>>True
+</code></pre>
+### isupper()
+<p>El método <code>isupper()</code> determina si todos todos los caracteres de la cadena son mayúsculas.</p>
+<pre><code class="language-python">
+"Hola Mundo".isupper()
+>>False
+</code></pre>
 ### isprintable()
 <p>El método <code>isprintable()</code> devuelve <code>True</code> si todos los caracteres de la cadena son imprimibles o si la cadena está vacía. De lo contrario, devuelve <code>False</code>.</p>
 <pre><code class="language-python">
@@ -216,6 +252,7 @@ print(cadena.isspace()) # True
 cadena = "Hola Mundo!"
 print(cadena.isspace()) # False
 </code></pre>
+## Métodos de transformación
 ### capitalize()
 <p>El método <code>capitalize()</code> devuelve una copia de la cadena con el primer carácter en mayúscula y el resto en minúscula.</p>
 <pre><code class="language-python">

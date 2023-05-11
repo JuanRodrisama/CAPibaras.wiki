@@ -148,6 +148,247 @@ print(inverso)  # "odnuM aloH"
 </code></pre>
 <p>En este ejemplo, el slicing comienza desde el principio del string (índice 0) y se seleccionan todos los caracteres hasta el final (índice -1), pero con un paso negativo (-1). Esto produce el string "odnuM aloH", que es el string original invertido.</p>
 
+<h3> Métodos de strings en Python </h3>
+<p> En Python, las cadenas de texto son un tipo de dato muy importante, y para trabajar con ellas existen una gran variedad de métodos útiles que nos permiten manipularlas y extraer información de ellas. A continuación, se presentan algunos de los métodos más comunes:</p>
+<h4> Métodos de búsqueda y conteo </h4>
+<h5> count </h5>
+<p> Este método nos permite contar el número de veces que aparece una subcadena en una cadena dada:</p>
+<pre><code class="language-python">
+texto = "¡Hola mundo! Hola amigos."
+conteo = texto.count("Hola")
+print(conteo) # Salida: 2
+</code></pre>
+<h5> find e index </h5>
+<p> Ambos métodos nos permiten encontrar la posición de la primera aparición de una subcadena en una cadena dada. La diferencia entre ellos es que <code>find</code> devuelve <code>-1</code> si la subcadena no se encuentra, mientras que <code>index</code> genera un error:</p>
+<pre><code class="language-python">
+texto = "¡Hola mundo! Hola amigos."
+posicion1 = texto.find("Hola")
+posicion2 = texto.index("mundo")
+posicion3 = texto.find("Python")
+#posicion4 = texto.index("Python") #Generaría un error
+
+print(posicion1) # Salida: 0
+print(posicion2) # Salida: 5
+print(posicion3) # Salida: -1
+</code></pre>
+<h5> rfind y rindex </h5>
+<p> Estos métodos funcionan de la misma forma que <code>find</code> e <code>index</code>, pero buscan la última aparición de la subcadena en lugar de la primera:</p>
+<pre><code class="language-python">
+texto = "¡Hola mundo! Hola amigos."
+posicion1 = texto.rfind("Hola")
+posicion2 = texto.rindex("mundo")
+posicion3 = texto.rfind("Python")
+#posicion4 = texto.rindex("Python") #Generaría un error
+
+print(posicion1) # Salida: 13
+print(posicion2) # Salida: 5
+print(posicion3) # Salida: -1
+</code></pre>
+<h5> startswitch y endswith </h5>
+<p> Estos métodos nos permiten comprobar si una cadena dada comienza o termina con una determinada subcadena:</p>
+<pre><code class="language-python">
+texto = "¡Hola mundo! Hola amigos."
+empieza_con_hola = texto.startswith("Hola")
+termina_con_amigos = texto.endswith("amigos")
+
+print(empieza_con_hola) # Salida: False
+print(termina_con_amigos) # Salida: True
+</code></pre>
+<h4> Métodos de validación </h4>
+<h5> isdigit, isdecimal y isalnum </h5>
+<p> Estos métodos nos permiten comprobar si una cadena está compuesta únicamente por caracteres numéricos (<code>isdigit</code>), por dígitos decimales (<code>isdecimal</code>) o por caracteres alfanuméricos (<code>isalnum</code>):</p>
+<pre><code class="language-python">
+num1 = "1234"
+num2 = "12.34"
+num3 = "12a34
+<h3>isprintable()</h3>
+<p>El método <code>isprintable()</code> devuelve <code>True</code> si todos los caracteres de la cadena son imprimibles o si la cadena está vacía. De lo contrario, devuelve <code>False</code>.</p>
+<pre><code class="language-python">
+cadena = "Hola Mundo!"
+print(cadena.isprintable()) # True
+
+cadena = "Hola\tMundo!"
+print(cadena.isprintable()) # False
+</code></pre>
+<h3>isspace()</h3>
+<p>El método <code>isspace()</code> devuelve <code>True</code> si todos los caracteres de la cadena son espacios en blanco, como tabuladores, espacios y saltos de línea. De lo contrario, devuelve <code>False</code>.</p>
+<pre><code class="language-python">
+cadena = " "
+print(cadena.isspace()) # True
+
+cadena = "Hola Mundo!"
+print(cadena.isspace()) # False
+</code></pre>
+<h3>capitalize()</h3>
+<p>El método <code>capitalize()</code> devuelve una copia de la cadena con el primer carácter en mayúscula y el resto en minúscula.</p>
+<pre><code class="language-python">
+cadena = "hola mundo"
+print(cadena.capitalize()) # Hola mundo
+</code></pre>
+<h3>encode()</h3>
+<p>El método <code>encode()</code> devuelve una versión codificada de la cadena.</p>
+<pre><code class="language-python">
+cadena = "Hola mundo"
+print(cadena.encode()) # b'Hola mundo'
+</code></pre>
+<h3>replace()</h3>
+<p>El método <code>replace()</code> devuelve una copia de la cadena con todas las ocurrencias de una subcadena dada reemplazada por otra.</p>
+<pre><code class="language-python">
+cadena = "Hola mundo"
+print(cadena.replace("mundo", "Python")) # Hola Python
+</code></pre>
+<h3>lower()</h3>
+<p>El método <code>lower()</code> devuelve una copia de la cadena en minúsculas.</p>
+<pre><code class="language-python">
+cadena = "Hola Mundo"
+print(cadena.lower()) # hola mundo
+</code></pre>
+<h3>upper()</h3>
+<p>El método <code>upper()</code> devuelve una copia de la cadena en mayúsculas.</p>
+<pre><code class="language-python">
+cadena = "Hola Mundo"
+print(cadena.upper()) # HOLA MUNDO
+</code></pre>
+<h3>swapcase()</h3>
+<p>El método <code>swapcase()</code> devuelve una copia de la cadena con las letras en mayúsculas cambiadas a minúsculas y viceversa.</p>
+<pre><code class="language-python">
+cadena = "Hola Mundo"
+print(cadena.swapcase()) # hOLA mUNDO
+</code></pre>
+<h3>strip(), lstrip() y rstrip()</h3>
+<p>Los métodos <code>strip()</code>, <code>lstrip()</code> y <code>rstrip()</code> son utilizados para eliminar caracteres de espacios en blanco (o cualquier otro caracter especificado) al principio o al final de una cadena de texto.</p>
+<ul>
+    <li><code>strip()</code> elimina los espacios en blanco al principio y al final de la cadena.</li>
+    <li><code>lstrip()</code> elimina los espacios en blanco al principio de la cadena.</li>
+    <li><code>rstrip()</code> elimina los espacios en blanco al final de la cadena.</li>
+</ul>
+<p>Ejemplo:</p>
+<pre><code class="language-python">
+texto = "     Hola mundo!     "
+
+# Elimina los espacios en blanco al principio y al final de la cadena.
+texto = texto.strip()
+
+print(texto) # Salida: "Hola mundo!"
+</code></pre>
+<p>También se puede especificar qué caracteres eliminar utilizando el argumento de los métodos:</p>
+<pre><code class="language-python">
+texto = "****Hola mundo!****"
+
+# Elimina los asteriscos al principio y al final de la cadena.
+texto = texto.strip("*")
+
+print(texto) # Salida: "Hola mundo!"
+</code></pre>
+<h3>center(), ljust() y rjust()</h3>
+<p>Los métodos <code>center()</code>, <code>ljust()</code> y <code>rjust()</code> se utilizan para justificar una cadena de texto en una longitud determinada. Estos métodos agregan caracteres de relleno (por defecto, espacios en blanco) antes o después de la cadena para ajustarla a la longitud especificada.</p>
+<ul>
+    <li><code>center()</code> justifica la cadena en el centro.</li>
+    <li><code>ljust()</code> justifica la cadena a la izquierda.</li>
+    <li><code>rjust()</code> justifica la cadena a la derecha.</li>
+</ul>
+<p>Ejemplo:</p>
+<pre><code class="language-python">
+texto = "Hola mundo"
+
+# Ajusta la cadena a una longitud de 20 caracteres centrada.
+texto = texto.center(20)
+
+print(texto) # Salida: "     Hola mundo     "
+</code></pre>
+<h3>split(), splitlines() y partition()</h3>
+<p>Los métodos <code>split()</code>, <code>splitlines()</code> y <code>partition()</code> se utilizan para dividir una cadena de texto en varias partes.</p>
+<ul>
+    <li><code>split()</code> divide la cadena en subcadenas utilizando un separador especificado (por defecto, un espacio en blanco) y devuelve una lista con las subcadenas.</li>
+    <li><code>splitlines()</code> divide la cadena en subcadenas utilizando el separador de línea (caracteres de salto de línea) y devuelve una lista con las subcadenas.</li>
+    <li><code>partition()</code> divide la cadena en tres partes utilizando un separador especificado y devuelve una tupla con las tres partes. La primera parte es todo lo que está antes del separador, la segunda parte es el separador en sí, y la tercera parte es todo lo que está después del separador.</li>
+</ul>
+<h3><code>center()</code></h3>
+<p>El método <code>center()</code> devuelve una cadena centrada en una cadena de ancho determinado con relleno.</p>
+<p>Su sintaxis es la siguiente:</p>
+<pre><code class="language-python">
+cadena.center(ancho, relleno)
+</code></pre>
+<ul>
+<li><code>ancho</code>: es la longitud total de la cadena resultante.</li>
+<li><code>relleno</code>: es el carácter que se utilizará para rellenar la cadena. De forma predeterminada, se utiliza el espacio en blanco.</li>
+</ul>
+Ejemplo:
+
+<pre><code class="language-python">
+cadena = "Hola"
+cadena_cent = cadena.center(10, "-")
+print(cadena_cent)
+# Salida: ---Hola---
+</code></pre>
+<h3><code>ljust()</code></h3>
+<p>El método <code>ljust()</code> devuelve una cadena justificada a la izquierda en una cadena de ancho determinado con relleno.</p>
+<p>Su sintaxis es la siguiente:</p>
+<pre><code class="language-python">
+cadena.ljust(ancho, relleno)
+</code></pre>
+<ul>
+<li><code>ancho</code>: es la longitud total de la cadena resultante.</li>
+<li><code>relleno</code>: es el carácter que se utilizará para rellenar la cadena. De forma predeterminada, se utiliza el espacio en blanco.</li>
+</ul>
+Ejemplo:
+
+<pre><code class="language-python">
+cadena = "Hola"
+cadena_ljust = cadena.ljust(10, "-")
+print(cadena_ljust)
+# Salida: Hola------
+</code></pre>
+<h3><code>rjust()</code></h3>
+<p>El método <code>rjust()</code> devuelve una cadena justificada a la derecha en una cadena de ancho determinado con relleno.</p>
+<p>Su sintaxis es la siguiente:</p>
+<pre><code class="language-python">
+cadena.rjust(ancho, relleno)
+</code></pre>
+<ul>
+<li><code>ancho</code>: es la longitud total de la cadena resultante.</li>
+<li><code>relleno</code>: es el carácter que se utilizará para rellenar la cadena. De forma predeterminada, se utiliza el espacio en blanco.</li>
+</ul>
+Ejemplo:
+
+<pre><code class="language-python">
+cadena = "Hola"
+cadena_rjust = cadena.rjust(10, "-")
+print(cadena_rjust)
+# Salida: ------Hola
+</code></pre>
+<h3><code>split()</code>, <code>splitlines()</code> y <code>partition()</code></h3>
+<p>Los métodos <code>split()</code>, <code>splitlines()</code> y <code>partition()</code> se utilizan para dividir una cadena en subcadenas.</p>
+<h4><code>split()</code></h4>
+<p>El método <code>split()</code> permite dividir una cadena de texto en una lista de subcadenas utilizando un separador específico. Por defecto, el separador utilizado es el espacio en blanco. Por ejemplo:</p>
+<pre><code class="language-python">
+texto = "Hola,este,es,un,ejemplo"
+lista = texto.split(",")
+print(lista)  # ['Hola', 'este', 'es', 'un', 'ejemplo']
+</code></pre>
+<p>El método <code>splitlines()</code> divide una cadena de texto en una lista de subcadenas separadas por saltos de línea.</p>
+<h3>Dividir una cadena de texto en tres partes</h3>
+<p>El método <code>partition()</code> divide una cadena de texto en tres partes, utilizando un separador específico. Devuelve una tupla con las tres partes, donde la segunda parte es el separador. Por ejemplo:</p>
+<pre><code class="language-python">
+texto = "Hola, este es un ejemplo"
+partes = texto.partition(",")
+print(partes)  # ('Hola', ',', ' este es un ejemplo')
+</code></pre>
+<p>El método <code>rpartition()</code> es similar a <code>partition()</code>, pero devuelve una tupla donde la última aparición del separador es el punto de división. Por ejemplo:</p>
+<pre><code class="language-python">
+texto = "Hola, este es un ejemplo"
+partes = texto.rpartition(",")
+print(partes)  # ('Hola, este es un ejemplo', ',', '')
+</code></pre>
+<h3>Unir una lista de subcadenas en una cadena de texto</h3>
+<p>El método <code>join()</code> permite unir una lista de subcadenas en una cadena de texto utilizando un separador específico. Por ejemplo:</p>
+<pre><code class="language-python">
+lista = ['Hola', 'este', 'es', 'un', 'ejemplo']
+texto = ",".join(lista)
+print(texto)  # 'Hola,este,es,un,ejemplo'
+</code></pre>
+
+
 <h3>Condicionales</h3>
 
 <p>Los condicionales en Python se escriben con la palabra clave <code>if</code>, seguida de una condición y un bloque de código indentado. Por ejemplo:</p>

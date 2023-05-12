@@ -194,4 +194,4 @@ Plataforma de entrega continua de código abierto que se enfoca en la automatiza
 Servidor de automatización open source escrito en Java. Está basado en el proyecto Hudson y es, dependiendo de la visión, un fork del proyecto o simplemente un cambio de nombre
 # CVs
 ## Datos de contacto
-<img src="../Imagenes/Datos-contacto">
+<img src="../Imagenes/Datos-contacto.png">

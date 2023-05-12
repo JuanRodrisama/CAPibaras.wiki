@@ -253,43 +253,43 @@ cadena = "Hola Mundo!"
 print(cadena.isspace()) # False
 </code></pre>
 ## Métodos de transformación
-### capitalize()
+<h3>capitalize()</h3>
 <p>El método <code>capitalize()</code> devuelve una copia de la cadena con el primer carácter en mayúscula y el resto en minúscula.</p>
 <pre><code class="language-python">
 cadena = "hola mundo"
 print(cadena.capitalize())  Hola mundo
 </code></pre>
-### encode()
+<h3>encode()</h3>
 <p>El método <code>encode()</code> devuelve una versión codificada de la cadena.</p>
 <pre><code class="language-python">
 cadena = "Hola mundo"
 print(cadena.encode())  b'Hola mundo'
 </code></pre>
-### replace()
+<h3>replace()</h3>
 <p>El método <code>replace()</code> devuelve una copia de la cadena con todas las ocurrencias de una subcadena dada reemplazada por otra.</p>
 <pre><code class="language-python">
 cadena = "Hola mundo"
 print(cadena.replace("mundo", "Python")) # Hola Python
 </code></pre>
-### lower()
+<h3>lower()</h3>
 <p>El método <code>lower()</code> devuelve una copia de la cadena en minúsculas.</p>
 <pre><code class="language-python">
 cadena = "Hola Mundo"
 print(cadena.lower())  hola mundo
 </code></pre>
-### upper()
+<h3>upper()</h3>
 <p>El método <code>upper()</code> devuelve una copia de la cadena en mayúsculas.</p>
 <pre><code class="language-python">
 cadena = "Hola Mundo"
 print(cadena.upper())  HOLA MUNDO
 </code></pre>
-### swapcase()
+<h3>swapcase()</h3>
 <p>El método <code>swapcase()</code> devuelve una copia de la cadena con las letras en mayúsculas cambiadas a minúsculas y viceversa.</p>
 <pre><code class="language-python">
 cadena = "Hola Mundo"
 print(cadena.swapcase())  hOLA mUNDO
 </code></pre>
-## Eliminación de caracteres o espacios en blanco
+<h2>Eliminación de caracteres o espacios en blanco</h2>
 <p>Los métodos <code>strip()</code>, <code>lstrip()</code> y <code>rstrip()</code> son utilizados para eliminar caracteres de espacios en blanco (o cualquier otro caracter especificado) al principio o al final de una cadena de texto.</p>
 <ul>
     <li><code>strip()</code> elimina los espacios en blanco al principio y al final de la cadena.</li>
@@ -300,7 +300,7 @@ print(cadena.swapcase())  hOLA mUNDO
 <pre><code class="language-python">
 texto = "     Hola mundo!     "
 
-## Elimina los espacios en blanco al principio y al final de la cadena.
+<h2>Elimina los espacios en blanco al principio y al final de la cadena.</h2>
 texto = texto.strip()
 
 print(texto)  Salida: "Hola mundo!"
@@ -309,7 +309,7 @@ print(texto)  Salida: "Hola mundo!"
 <pre><code class="language-python">
 texto = "****Hola mundo!****"
 
-## Elimina los asteriscos al principio y al final de la cadena.
+<h2> Elimina los asteriscos al principio y al final de la cadena.</h2>
 texto = texto.strip("*")
 
 print(texto)  Salida: "Hola mundo!"

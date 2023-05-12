@@ -167,29 +167,28 @@ Proceso que elimina las copias excesivsa de los datos y reduce significativament
 Zona de red montada entre internet y la red interna, generalmente expuesta a internet. 
 
 # Microsoft planner
-## Gestionar tareas en sprints para
-trabajos en equipo.
+Gestionar tareas en sprints para trabajos en equipo.
 
 # IDE
-## Entorno de desarrollo integrado, es una aplicación informática que proporciona servicios  para facilitar al desarrollador o programador.
+Entorno de desarrollo integrado, es una aplicación informática que proporciona servicios  para facilitar al desarrollador o programador.
 
 # GO
-## lenguaje de programación opensource desarrollado por Google.
+Lenguaje de programación opensource desarrollado por Google.
 
 # GOLAND
-## IDE basado en go creado por JetBrains, compatible con JavaScript, TypeScript y bases de datos.
+IDE basado en go creado por JetBrains, compatible con JavaScript, TypeScript y bases de datos.
 
 # JIRA
-## Producto de software propietario para la gestión de proyectos, seguimiento de errores e incidencias. La herramienta fue desarrollada por la empresa australiana Atlassian
+Producto de software propietario para la gestión de proyectos, seguimiento de errores e incidencias. La herramienta fue desarrollada por la empresa australiana Atlassian
 
 # REDMINE
-## Herramienta para la gestión de proyectos, que con sus diversas funcionalidades permite a los usuarios de diferentes proyectos realizar el seguimiento y organización de los mismos.
+Herramienta para la gestión de proyectos, que con sus diversas funcionalidades permite a los usuarios de diferentes proyectos realizar el seguimiento y organización de los mismos.
 
 # TeamCity
-## TeamCity es un servidor de gestión de compilación e integración continua de JetBrains. Se lanzó por primera vez el 2 de octubre de 2006 y es un software comercial con licencia patentada: hay disponibles una licencia freemium para hasta 100 configuraciones de compilación y tres licencias gratuitas de Build Agent.
+TeamCity es un servidor de gestión de compilación e integración continua de JetBrains. Se lanzó por primera vez el 2 de octubre de 2006 y es un software comercial con licencia patentada: hay disponibles una licencia freemium para hasta 100 configuraciones de compilación y tres licencias gratuitas de Build Agent.
 
 # Spinnaker
-## Plataforma de entrega continua de código abierto que se enfoca en la automatización de la entrega y la implementación de software en la nube. Es capaz de automatizar todo el proceso de implementación, desde la creación de la imagen del contenedor hasta el despliegue en producción.
+Plataforma de entrega continua de código abierto que se enfoca en la automatización de la entrega y la implementación de software en la nube. Es capaz de automatizar todo el proceso de implementación, desde la creación de la imagen del contenedor hasta el despliegue en producción.
 
 # Jenkins
-## Servidor de automatización open source escrito en Java. Está basado en el proyecto Hudson y es, dependiendo de la visión, un fork del proyecto o simplemente un cambio de nombre
+Servidor de automatización open source escrito en Java. Está basado en el proyecto Hudson y es, dependiendo de la visión, un fork del proyecto o simplemente un cambio de nombre

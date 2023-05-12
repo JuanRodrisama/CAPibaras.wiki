@@ -54,3 +54,7 @@ Después de la daily seguimos haciendo teambuilding, desarrollando el vínculo e
 posteriormente seguimos con los cursos de Python e inglés.
 Se han añadido apuntes de Python al glosario.
 
+12/05/2023 - Lafu
+
+Hoy hemos continuado con el reto de Terraform en el cual comenzamos a realizar pruebas de funcionamiento y hemos descubierto mucho errores, por lo que comenzamos a pensar como solucionarlos, hemos tenido un rato de descanso conjunto y tras este, volvimos al trabajo relacionado con Terraform.
+

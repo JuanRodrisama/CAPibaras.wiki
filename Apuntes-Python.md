@@ -289,7 +289,7 @@ print(cadena.upper())  HOLA MUNDO
 cadena = "Hola Mundo"
 print(cadena.swapcase())  hOLA mUNDO
 </code></pre>
-<h2>Strip(), Istrip() y rstrip()</h2>
+<h3>Strip(), Istrip() y rstrip()</h3>
 <p>Los métodos <code>strip()</code>, <code>lstrip()</code> y <code>rstrip()</code> son utilizados para eliminar caracteres de espacios en blanco (o cualquier otro caracter especificado) al principio o al final de una cadena de texto.</p>
 <ul>
     <li><code>strip()</code> elimina los espacios en blanco al principio y al final de la cadena.</li>

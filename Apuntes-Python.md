@@ -289,7 +289,7 @@ print(cadena.upper())  HOLA MUNDO
 cadena = "Hola Mundo"
 print(cadena.swapcase())  hOLA mUNDO
 </code></pre>
-<h2>Eliminación de caracteres o espacios en blanco</h2>
+<h2>Strip(), Istrip() y rstrip()</h2>
 <p>Los métodos <code>strip()</code>, <code>lstrip()</code> y <code>rstrip()</code> son utilizados para eliminar caracteres de espacios en blanco (o cualquier otro caracter especificado) al principio o al final de una cadena de texto.</p>
 <ul>
     <li><code>strip()</code> elimina los espacios en blanco al principio y al final de la cadena.</li>
@@ -299,19 +299,13 @@ print(cadena.swapcase())  hOLA mUNDO
 <p>Ejemplo:</p>
 <pre><code class="language-python">
 texto = "     Hola mundo!     "
-
-<h2>Elimina los espacios en blanco al principio y al final de la cadena.</h2>
 texto = texto.strip()
-
 print(texto)  Salida: "Hola mundo!"
 </code></pre>
 <p>También se puede especificar qué caracteres eliminar utilizando el argumento de los métodos:</p>
 <pre><code class="language-python">
 texto = "****Hola mundo!****"
-
-<h2> Elimina los asteriscos al principio y al final de la cadena.</h2>
 texto = texto.strip("*")
-
 print(texto)  Salida: "Hola mundo!"
 </code></pre>
 <h3>center(), ljust() y rjust()</h3>
@@ -324,13 +318,10 @@ print(texto)  Salida: "Hola mundo!"
 <p>Ejemplo:</p>
 <pre><code class="language-python">
 texto = "Hola mundo"
-
-## Ajusta la cadena a una longitud de 20 caracteres centrada.
 texto = texto.center(20)
-
 print(texto)  Salida: "     Hola mundo     "
 </code></pre>
-## División de cadenas de texto en partes
+<h2>Métodos de separación y unión.</h2>
 <p>Los métodos <code>split()</code>, <code>splitlines()</code> y <code>partition()</code> se utilizan para dividir una cadena de texto en varias partes.</p>
 <ul>
     <li><code>split()</code> divide la cadena en subcadenas utilizando un separador especificado (por defecto, un espacio en blanco) y devuelve una lista con las subcadenas.</li>

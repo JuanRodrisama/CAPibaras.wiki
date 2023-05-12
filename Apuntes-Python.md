@@ -58,30 +58,30 @@ Hola, mi nombre es Juan y tengo 30 años
 a = 10
 b = 3
 
-print(a + b)  # 13
-print(a - b)  # 7
-print(a * b)  # 30
-print(a / b)  # 3.3333333333333335
-print(a // b)  # 3
-print(a % b)  # 1
-print(a ** b)  # 1000
-print(a ** 0.5)  # 3.1622776601683795
+print(a + b)   13
+print(a - b)   7
+print(a * b)   30
+print(a / b)   3.3333333333333335
+print(a // b)   3
+print(a % b)   1
+print(a ** b)   1000
+print(a ** 0.5)   3.1622776601683795
 </code></pre>
 
 # Redondeo de números
 <p>Python proporciona dos funciones incorporadas para el redondeo de números: round() y format(). La función round() se utiliza para redondear un número al entero más cercano, con la opción de especificar el número de dígitos decimales para redondear. Por ejemplo:</p>
 <pre><code class="language-python">
 x = 3.14159
-print(round(x))  # 3
-print(round(x, 2))  # 3.14
-print(round(x, 3))  # 3.142
+print(round(x))   3
+print(round(x, 2))   3.14
+print(round(x, 3))   3.142
 </code></pre>
 <p>La función format() se utiliza para formatear un número con un número específico de dígitos decimales, y también se puede utilizar para redondear un número. Por ejemplo:</p>
 <pre><code class="language-python">
 x = 3.14159
-print("{:.0f}".format(x))  # 3
-print("{:.2f}".format(x))  # 3.14
-print("{:.3f}".format(x))  # 3.142
+print("{:.0f}".format(x))   3
+print("{:.2f}".format(x))   3.14
+print("{:.3f}".format(x))   3.142
 </code></pre>
 <p>En ambos casos, el número se redondeará al entero más cercano si el número de dígitos decimales es 0.</p>
 
@@ -90,19 +90,19 @@ print("{:.3f}".format(x))  # 3.142
 <pre><code class="language-python">
 texto = "Python es un lenguaje de programación popular."
 posicion = texto.index("lenguaje")
-print(posicion)  # 15
+print(posicion)   15
 </code></pre>
 <p>También es posible especificar un índice de inicio y un índice de fin para restringir la búsqueda a una subcadena del string. Las apariciones antes del índice de inicio y después del índice de fin se ignoran. Por ejemplo:</p>
 <pre><code class="language-python">
 texto = "Python es un lenguaje de programación popular."
 posicion = texto.index("lenguaje", 10, 25)
-print(posicion)  # 15
+print(posicion)   15
 </code></pre>
 <p>También es posible buscar la posición de la última aparición de la cadena de caracteres buscada en el string utilizando el método <code>rindex()</code>. Este método funciona de la misma manera que <code>index()</code>, pero busca en sentido inverso desde el final del string. Por ejemplo:</p>
 <pre><code class="language-python">
 texto = "Python es un lenguaje de programación popular."
 posicion = texto.rindex("o")
-print(posicion)  # 44
+print(posicion)   44
 </code></pre>
 
 # Extracción de subcadenas de un string mediante slicing
@@ -110,45 +110,45 @@ print(posicion)  # 44
 <pre><code class="language-python">
 saludo = "Hola Mundo"
 subcadena = saludo[2:6]
-print(subcadena)  # "la_M"
+print(subcadena)   "la_M"
 </code></pre>
 <p>En este ejemplo, la subcadena seleccionada comienza en el índice 2 ("l") y finaliza en el índice 6 ("M"), incluyendo ambos índices. El paso es 1 por defecto, lo que significa que se seleccionan los caracteres consecutivos en el rango especificado.</p>
 <p>También es posible especificar un paso para seleccionar caracteres no consecutivos. Por ejemplo:</p>
 <pre><code class="language-python">
 saludo = "Hola Mundo"
 subcadena = saludo[::2]
-print(subcadena)  # "Hl ud"
+print(subcadena)   "Hl ud"
 </code></pre>
 <p>En este ejemplo, el paso es 2, lo que significa que se seleccionan los caracteres cada dos posiciones. Esto produce la subcadena "Hl ud". Si se quisieran seleccionar los caracteres cada tres posiciones, el paso sería 3:</p>
 <pre><code class="language-python">
 saludo = "Hola Mundo"
 subcadena = saludo[::3]
-print(subcadena)  # "Hau"
+print(subcadena)   "Hau"
 </code></pre>
 <p>Es importante tener en cuenta que los índices de inicio y fin pueden ser negativos, lo que significa que se cuentan desde el final del string. Por ejemplo, el último caracter de un string tiene un índice de -1:</p>
 <pre><code class="language-python">
 saludo = "Hola Mundo"
 ultimo_caracter = saludo[-1]
-print(ultimo_caracter)  # "o"
+print(ultimo_caracter)  "o"
 </code></pre>
 <p>Con los índices negativos también se pueden seleccionar subcadenas desde el final del string. Por ejemplo, para seleccionar los últimos cuatro caracteres de un string:</p>
 <pre><code class="language-python">
 saludo = "Hola Mundo"
 subcadena = saludo[-4:]
-print(subcadena)  # "undo"
+print(subcadena)   "undo"
 </code></pre>
 <p>En este ejemplo, el índice de inicio es -4 y el índice de fin se omite, lo que significa que se seleccionan todos los caracteres hasta el final del string.</p>
 <p>En Python, es posible invertir el orden de un string utilizando el slicing con un paso negativo. Por ejemplo:</p>
 <pre><code class="language-python">
 saludo = "Hola Mundo"
 inverso = saludo[::-1]
-print(inverso)  # "odnuM aloH"
+print(inverso)   "odnuM aloH"
 </code></pre>
 <p>En este ejemplo, el slicing comienza desde el principio del string (índice 0) y se seleccionan todos los caracteres hasta el final (índice -1), pero con un paso negativo (-1). Esto produce el string "odnuM aloH", que es el string original invertido.</p>
 
 # Métodos de strings en Python
 <p> En Python, las cadenas de texto son un tipo de dato muy importante, y para trabajar con ellas existen una gran variedad de métodos útiles que nos permiten manipularlas y extraer información de ellas. A continuación, se presentan algunos de los métodos más comunes:</p>
-## Métodos de análisis
+<h2>Métodos de análisis</h2>
 <h3>count</h3>
 <p> Este método nos permite contar el número de veces que aparece una subcadena en una cadena dada:</p>
 <pre><code class="language-python">

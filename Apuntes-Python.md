@@ -328,84 +328,34 @@ print(texto)  Salida: "     Hola mundo     "
     <li><code>splitlines()</code> divide la cadena en subcadenas utilizando el separador de línea (caracteres de salto de línea) y devuelve una lista con las subcadenas.</li>
     <li><code>partition()</code> divide la cadena en tres partes utilizando un separador especificado y devuelve una tupla con las tres partes. La primera parte es todo lo que está antes del separador, la segunda parte es el separador en sí, y la tercera parte es todo lo que está después del separador.</li>
 </ul>
-<h3><code>center()</code></h3>
-<p>El método <code>center()</code> devuelve una cadena centrada en una cadena de ancho determinado con relleno.</p>
-<p>Su sintaxis es la siguiente:</p>
-<pre><code class="language-python">
-cadena.center(ancho, relleno)
-</code></pre>
-<ul>
-<li><code>ancho</code>: es la longitud total de la cadena resultante.</li>
-<li><code>relleno</code>: es el carácter que se utilizará para rellenar la cadena. De forma predeterminada, se utiliza el espacio en blanco.</li>
-</ul>
-Ejemplo:
-
-<pre><code class="language-python">
-cadena = "Hola"
-cadena_cent = cadena.center(10, "-")
-print(cadena_cent)
-# Salida: ---Hola---
-</code></pre>
-<h3><code>ljust()</code></h3>
-<p>El método <code>ljust()</code> devuelve una cadena justificada a la izquierda en una cadena de ancho determinado con relleno.</p>
-<p>Su sintaxis es la siguiente:</p>
-<pre><code class="language-python">
-cadena.ljust(ancho, relleno)
-</code></pre>
-<ul>
-<li><code>ancho</code>: es la longitud total de la cadena resultante.</li>
-<li><code>relleno</code>: es el carácter que se utilizará para rellenar la cadena. De forma predeterminada, se utiliza el espacio en blanco.</li>
-</ul>
-Ejemplo:
-
-<pre><code class="language-python">
-cadena = "Hola"
-cadena_ljust = cadena.ljust(10, "-")
-print(cadena_ljust)
-# Salida: Hola------
-</code></pre>
-<h3><code>rjust()</code></h3>
-<p>El método <code>rjust()</code> devuelve una cadena justificada a la derecha en una cadena de ancho determinado con relleno.</p>
-<p>Su sintaxis es la siguiente:</p>
-<pre><code class="language-python">
-cadena.rjust(ancho, relleno)
-</code></pre>
-<ul>
-<li><code>ancho</code>: es la longitud total de la cadena resultante.</li>
-<li><code>relleno</code>: es el carácter que se utilizará para rellenar la cadena. De forma predeterminada, se utiliza el espacio en blanco.</li>
-</ul>
-Ejemplo:
-
-<pre><code class="language-python">
-cadena = "Hola"
-cadena_rjust = cadena.rjust(10, "-")
-print(cadena_rjust)
-# Salida: ------Hola
-</code></pre>
-<h3><code>split()</code>, <code>splitlines()</code> y <code>partition()</code></h3>
-<p>Los métodos <code>split()</code>, <code>splitlines()</code> y <code>partition()</code> se utilizan para dividir una cadena en subcadenas.</p>
-<h4><code>split()</code></h4>
+<h3><code>split()</code></h3>
 <p>El método <code>split()</code> permite dividir una cadena de texto en una lista de subcadenas utilizando un separador específico. Por defecto, el separador utilizado es el espacio en blanco. Por ejemplo:</p>
 <pre><code class="language-python">
 texto = "Hola,este,es,un,ejemplo"
 lista = texto.split(",")
 print(lista)  # ['Hola', 'este', 'es', 'un', 'ejemplo']
 </code></pre>
+<h3>splitlines()</h3>
 <p>El método <code>splitlines()</code> divide una cadena de texto en una lista de subcadenas separadas por saltos de línea.</p>
-<h3>Dividir una cadena de texto en tres partes</h3>
+<pre><code class="language-python">
+"Hola mundo!\nHello world!".splitlines()
+>> ['Hola mundo!','Hello world!']
+</code></pre>
+<h3>partition()</h3>
 <p>El método <code>partition()</code> divide una cadena de texto en tres partes, utilizando un separador específico. Devuelve una tupla con las tres partes, donde la segunda parte es el separador. Por ejemplo:</p>
 <pre><code class="language-python">
 texto = "Hola, este es un ejemplo"
 partes = texto.partition(",")
 print(partes)  # ('Hola', ',', ' este es un ejemplo')
 </code></pre>
+<h3>rpartition()</h3>
 <p>El método <code>rpartition()</code> es similar a <code>partition()</code>, pero devuelve una tupla donde la última aparición del separador es el punto de división. Por ejemplo:</p>
 <pre><code class="language-python">
 texto = "Hola, este es un ejemplo"
 partes = texto.rpartition(",")
 print(partes)  # ('Hola, este es un ejemplo', ',', '')
 </code></pre>
-<h3>Unir una lista de subcadenas en una cadena de texto</h3>
+<h3>Join()</h3>
 <p>El método <code>join()</code> permite unir una lista de subcadenas en una cadena de texto utilizando un separador específico. Por ejemplo:</p>
 <pre><code class="language-python">
 lista = ['Hola', 'este', 'es', 'un', 'ejemplo']
@@ -414,7 +364,7 @@ print(texto)  # 'Hola,este,es,un,ejemplo'
 </code></pre>
 
 
-<h3>Condicionales</h3>
+<h1>Condicionales</h1>
 
 <p>Los condicionales en Python se escriben con la palabra clave <code>if</code>, seguida de una condición y un bloque de código indentado. Por ejemplo:</p>
 
@@ -425,7 +375,7 @@ else:
     print("x es negativo o cero")
 </code></pre>
 
-<h3>Bucles</h3>
+<h1>Bucles</h1>
 
 <p>Los bucles en Python se escriben con las palabras clave <code>for</code> o <code>while</code>, seguidas de una variable de iteración y un bloque de código indentado. Por ejemplo:</p>
 
@@ -437,7 +387,7 @@ while x &lt; 10:
     x += 1
 </code></pre>
 
-<h3>Funciones</h3>
+<h1>Funciones</h1>
 
 <p>Las funciones en Python se definen con la palabra clave <code>def</code>, seguida del nombre de la función, sus argumentos entre paréntesis y un bloque de código indentado. Por ejemplo:</p>
 

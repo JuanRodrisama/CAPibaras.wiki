@@ -2,4 +2,4 @@
 
 - [ ] Checkbox vacía
 - [x] Checkbox marcada
-<img src=perro.jpg>
+<img src= perro.jpg></img>

@@ -195,3 +195,12 @@ Servidor de automatización open source escrito en Java. Está basado en el proy
 # CVs
 ## Datos de contacto
 <img src="Imagenes/Datos-contacto.png">
+
+## Experiencia laboral
+<img src="Imagenes/Experiencia-laboral">
+
+## Formación
+<img src="Imagenes/Formacion">
+
+## Perfil profesional
+<img src="Imagenes/Perfil-profesional>

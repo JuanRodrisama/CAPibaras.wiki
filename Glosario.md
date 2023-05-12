@@ -197,10 +197,10 @@ Servidor de automatización open source escrito en Java. Está basado en el proy
 <img src="Imagenes/Datos-contacto.png">
 
 ## Experiencia laboral
-<img src="Imagenes/Experiencia-laboral">
+<img src="Imagenes/Experiencia-laboral.png">
 
 ## Formación
-<img src="Imagenes/Formacion">
+<img src="Imagenes/Formacion.png">
 
 ## Perfil profesional
-<img src="Imagenes/Perfil-profesional>
+<img src="Imagenes/Perfil-profesional.png">

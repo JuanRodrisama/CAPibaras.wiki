@@ -182,7 +182,7 @@ print(posicion1) # Salida: 13
 print(posicion2) # Salida: 5
 print(posicion3) # Salida: -1
 </code></pre>
-### startswich y endswith
+<h3>startswich y endswith</h3>
 <p> Estos métodos nos permiten comprobar si una cadena dada comienza o termina con una determinada subcadena:</p>
 <pre><code class="language-python">
 texto = "¡Hola mundo! Hola amigos."
@@ -192,49 +192,49 @@ termina_con_amigos = texto.endswith("amigos")
 print(empieza_con_hola) # Salida: False
 print(termina_con_amigos) # Salida: True
 </code></pre>
-### isdigit()
+<h3>isdigit()</h3>
 <p>El método <code>isdigit()</code> determina si todos los caracteres de la cadena son dígitos, o pueden transformar números, incluidos aquellos correspondientes a lenguas orientales.</p>
 <pre><code class="language-python">
 "abc123".isdigit()
 >>False
 </code></pre>
-### isnumeric()
+<h3>isnumeric()</h3>
 <p>El método <code>isnumeric()</code> determina si todos los caracteres de la cadena son números, incluye tambien caracteres de connotacion numérica que no necesariamente son dígitos.</p>
 <pre><code class="language-python">
 "abc123".isnumeric()
 >>True
 </code></pre>
-### isdecimal()
+<h3>isdecimal()</h3>
 <p>El método <code>isdecimal()</code> determina si todos los caracteres de la cadena son decimales; eso e, formados por dígitos del 0 al 9..</p>
 <pre><code class="language-python">
 "1234".isdecimal()
 >>True
 </code></pre>
-### isalnum()
+<h3>isalnum()</h3>
 <p>El método <code>isalnum()</code> determina si todos los caracteres de la cadena son alfanuméricos.</p>
 <pre><code class="language-python">
 "abc123".isalnum()
 >>True
 </code></pre>
-### isalpha()
+<h3>isalpha()</h3>
 <p>El método <code>isalpha()</code> determina si todos los caracteres de la cadena son alfabéticos.</p>
 <pre><code class="language-python">
 "abc123".isalpha()
 >>False
 </code></pre>
-### islower()
+<h3>islower()</h3>
 <p>El método <code>islower()</code> determina si todos todos los caracteres de la cadena son minúsculas.</p>
 <pre><code class="language-python">
 "abcdef".islower()
 >>True
 </code></pre>
-### isupper()
+<h3>isupper()</h3>
 <p>El método <code>isupper()</code> determina si todos todos los caracteres de la cadena son mayúsculas.</p>
 <pre><code class="language-python">
 "Hola Mundo".isupper()
 >>False
 </code></pre>
-### isprintable()
+<h3>isprintable()</h3>
 <p>El método <code>isprintable()</code> devuelve <code>True</code> si todos los caracteres de la cadena son imprimibles o si la cadena está vacía. De lo contrario, devuelve <code>False</code>.</p>
 <pre><code class="language-python">
 cadena = "Hola Mundo!"
@@ -252,7 +252,7 @@ print(cadena.isspace()) # True
 cadena = "Hola Mundo!"
 print(cadena.isspace()) # False
 </code></pre>
-## Métodos de transformación
+<h2>Métodos de transformación</h2>
 <h3>capitalize()</h3>
 <p>El método <code>capitalize()</code> devuelve una copia de la cadena con el primer carácter en mayúscula y el resto en minúscula.</p>
 <pre><code class="language-python">
@@ -328,7 +328,7 @@ print(texto)  Salida: "     Hola mundo     "
     <li><code>splitlines()</code> divide la cadena en subcadenas utilizando el separador de línea (caracteres de salto de línea) y devuelve una lista con las subcadenas.</li>
     <li><code>partition()</code> divide la cadena en tres partes utilizando un separador especificado y devuelve una tupla con las tres partes. La primera parte es todo lo que está antes del separador, la segunda parte es el separador en sí, y la tercera parte es todo lo que está después del separador.</li>
 </ul>
-<h3><code>split()</code></h3>
+<h3>split()</h3>
 <p>El método <code>split()</code> permite dividir una cadena de texto en una lista de subcadenas utilizando un separador específico. Por defecto, el separador utilizado es el espacio en blanco. Por ejemplo:</p>
 <pre><code class="language-python">
 texto = "Hola,este,es,un,ejemplo"

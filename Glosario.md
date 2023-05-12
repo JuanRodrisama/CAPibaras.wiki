@@ -204,3 +204,7 @@ Servidor de automatización open source escrito en Java. Está basado en el proy
 
 ## Perfil profesional
 <img src="Imagenes/Perfil-profesional.png">
+
+# Linkedin
+## Lo que si hay que poner
+<img src="Imagenes/Linkedin-lo-que-si.png">

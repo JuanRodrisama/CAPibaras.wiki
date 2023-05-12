@@ -257,13 +257,13 @@ print(cadena.isspace()) # False
 <p>El método <code>capitalize()</code> devuelve una copia de la cadena con el primer carácter en mayúscula y el resto en minúscula.</p>
 <pre><code class="language-python">
 cadena = "hola mundo"
-print(cadena.capitalize()) # Hola mundo
+print(cadena.capitalize())  Hola mundo
 </code></pre>
 ### encode()
 <p>El método <code>encode()</code> devuelve una versión codificada de la cadena.</p>
 <pre><code class="language-python">
 cadena = "Hola mundo"
-print(cadena.encode()) # b'Hola mundo'
+print(cadena.encode())  b'Hola mundo'
 </code></pre>
 ### replace()
 <p>El método <code>replace()</code> devuelve una copia de la cadena con todas las ocurrencias de una subcadena dada reemplazada por otra.</p>
@@ -275,19 +275,19 @@ print(cadena.replace("mundo", "Python")) # Hola Python
 <p>El método <code>lower()</code> devuelve una copia de la cadena en minúsculas.</p>
 <pre><code class="language-python">
 cadena = "Hola Mundo"
-print(cadena.lower()) # hola mundo
+print(cadena.lower())  hola mundo
 </code></pre>
 ### upper()
 <p>El método <code>upper()</code> devuelve una copia de la cadena en mayúsculas.</p>
 <pre><code class="language-python">
 cadena = "Hola Mundo"
-print(cadena.upper()) # HOLA MUNDO
+print(cadena.upper())  HOLA MUNDO
 </code></pre>
 ### swapcase()
 <p>El método <code>swapcase()</code> devuelve una copia de la cadena con las letras en mayúsculas cambiadas a minúsculas y viceversa.</p>
 <pre><code class="language-python">
 cadena = "Hola Mundo"
-print(cadena.swapcase()) # hOLA mUNDO
+print(cadena.swapcase())  hOLA mUNDO
 </code></pre>
 ## Eliminación de caracteres o espacios en blanco
 <p>Los métodos <code>strip()</code>, <code>lstrip()</code> y <code>rstrip()</code> son utilizados para eliminar caracteres de espacios en blanco (o cualquier otro caracter especificado) al principio o al final de una cadena de texto.</p>
@@ -303,7 +303,7 @@ texto = "     Hola mundo!     "
 ## Elimina los espacios en blanco al principio y al final de la cadena.
 texto = texto.strip()
 
-print(texto) # Salida: "Hola mundo!"
+print(texto)  Salida: "Hola mundo!"
 </code></pre>
 <p>También se puede especificar qué caracteres eliminar utilizando el argumento de los métodos:</p>
 <pre><code class="language-python">
@@ -312,7 +312,7 @@ texto = "****Hola mundo!****"
 ## Elimina los asteriscos al principio y al final de la cadena.
 texto = texto.strip("*")
 
-print(texto) # Salida: "Hola mundo!"
+print(texto)  Salida: "Hola mundo!"
 </code></pre>
 <h3>center(), ljust() y rjust()</h3>
 <p>Los métodos <code>center()</code>, <code>ljust()</code> y <code>rjust()</code> se utilizan para justificar una cadena de texto en una longitud determinada. Estos métodos agregan caracteres de relleno (por defecto, espacios en blanco) antes o después de la cadena para ajustarla a la longitud especificada.</p>
@@ -328,7 +328,7 @@ texto = "Hola mundo"
 ## Ajusta la cadena a una longitud de 20 caracteres centrada.
 texto = texto.center(20)
 
-print(texto) # Salida: "     Hola mundo     "
+print(texto)  Salida: "     Hola mundo     "
 </code></pre>
 ## División de cadenas de texto en partes
 <p>Los métodos <code>split()</code>, <code>splitlines()</code> y <code>partition()</code> se utilizan para dividir una cadena de texto en varias partes.</p>

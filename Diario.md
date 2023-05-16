@@ -58,3 +58,6 @@ Se han añadido apuntes de Python al glosario.
 
 Hoy hemos continuado con el reto de Terraform en el cual comenzamos a realizar pruebas de funcionamiento y hemos descubierto mucho errores, por lo que comenzamos a pensar como solucionarlos, hemos tenido un rato de descanso conjunto y tras este, volvimos al trabajo relacionado con Terraform.
 
+15/05/2023 - Andrea
+
+Hoy hemos hecho unos ejercicios en equipo para entender todos la estructura básica de Terraform. También hicimos un análisis DAFO pero esta vez de cada uno. La estructura de Terraform al fin funciona (más o menos).

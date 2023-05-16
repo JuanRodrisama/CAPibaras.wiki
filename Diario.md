@@ -61,3 +61,7 @@ Hoy hemos continuado con el reto de Terraform en el cual comenzamos a realizar p
 15/05/2023 - Andrea
 
 Hoy hemos hecho unos ejercicios en equipo para entender todos la estructura básica de Terraform. También hicimos un análisis DAFO pero esta vez de cada uno. La estructura de Terraform al fin funciona (más o menos).
+
+16/05/2023 - Adrián Naves
+
+Hoy hemos terminado de entender como realizar bien la estructura de Terraform y hemos conseguido que funcione todo perfectamente, también hablamos de como va mejorando cada aspecto del analisis DAFO poco a poco.

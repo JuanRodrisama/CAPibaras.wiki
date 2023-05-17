@@ -65,3 +65,6 @@ Hoy hemos hecho unos ejercicios en equipo para entender todos la estructura bás
 16/05/2023 - Adrián Naves
 
 Hoy hemos terminado de entender como realizar bien la estructura de Terraform y hemos conseguido que funcione todo perfectamente, también hablamos de como va mejorando cada aspecto del analisis DAFO poco a poco.
+
+17/05/2023 - Juan Rodriguez
+Hoy tuvimos una reunión de equipo para tratar el tema de la expulsión de una compañera del equipo y empezar a hablar del proyecto. Luego seguimos optimizando el código de Terraform. Por último, tuvimos una charla sobre la nube y automatismos.

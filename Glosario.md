@@ -104,7 +104,11 @@ Rol que coordina un equipo de trabajo en la realización de tareas.
 # SAP (Sistemas, Aplicaciones y Productos para el Procesamiento de Datos)
 Sap es un software de gestión para empresas que enlaza todas las patas de una empresa.
 
+#Sales2Delivery
+seguimiento y gestión de todo el proceso desde la venta inicial hasta la entrega final.
 
+#Diagrama de Grantt
+Herramienta visual que muestra las tareas del proyecto como barras horizontales en un eje de tiempo. Dejando claras las fechas de inicio y final de cada tarea y su progreso actual
 
 # DevOps
 La cultura DevOps es una forma de trabajo en equipo entre desarrolladores (Dev) y operaciones(Ops) que se enfoca en la mejora continua y la colaboración para mejorar la eficiencia en el desarrollo y la entrega de software.
@@ -168,6 +172,9 @@ Zona de red montada entre internet y la red interna, generalmente expuesta a int
 
 # Microsoft planner
 Gestionar tareas en sprints para trabajos en equipo.
+
+# Microsoft project
+oftware de gestión de proyectos que permite mantener un control sobre todos los procesos y tareas.
 
 # IDE
 Entorno de desarrollo integrado, es una aplicación informática que proporciona servicios  para facilitar al desarrollador o programador.

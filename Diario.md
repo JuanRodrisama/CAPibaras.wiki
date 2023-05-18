@@ -68,3 +68,9 @@ Hoy hemos terminado de entender como realizar bien la estructura de Terraform y 
 
 17/05/2023 - Juan Rodriguez
 Hoy tuvimos una reunión de equipo para tratar el tema de la expulsión de una compañera del equipo y empezar a hablar del proyecto. Luego seguimos optimizando el código de Terraform. Por último, tuvimos una charla sobre la nube y automatismos.
+
+18/05/2023  - M.A.S
+En el día de hoy hemos comenzado con una reunión en la Office, en la cual el equipo ha estado pensando acerca del proyecto de CAP, particularmente en cuanto a la presentación, valorando distintas herramientas y enfoques.
+A continuación, reunión con mentores de la empresa, para poder reflexionar acerca de la pérdida de un miembro del grupo.
+<b>Charla de Project Management</b> Conociendo la herrameinta <i>Microsoft Project</i> con distintas fases,problemas y dificultades derivadas de la misma.
+Por último, a partir de las 12, reunion de equipo para proseguir con la presentación.

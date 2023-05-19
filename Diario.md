@@ -78,4 +78,6 @@ Por último, a partir de las 12, reunion de equipo para proseguir con la present
 
 
 19/05/2023 - Viti :)
+
+Seguimos tabajando la presentación del proyecto.
 Se han añadido términos al glosario.       

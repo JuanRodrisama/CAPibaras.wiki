@@ -75,3 +75,7 @@ En el día de hoy hemos comenzado con una reunión en la Office, en la cual el e
 A continuación, reunión con mentores de la empresa, para poder reflexionar acerca de la pérdida de un miembro del grupo.
 <b>Charla de Project Management</b> Conociendo la herramienta <i>Microsoft Project</i> con distintas fases,problemas y dificultades derivadas de la misma.
 Por último, a partir de las 12, reunion de equipo para proseguir con la presentación.
+
+
+19/05/2023 - Viti :)
+Se han añadido términos al glosario.       

@@ -220,3 +220,21 @@ Servidor de automatización open source escrito en Java. Está basado en el proy
 # Linkedin
 ## Lo que si hay que poner
 <img src="Imagenes/Linkedin-lo-que-si.png">
+
+
+SaaS :es un modelo de distribución y de licencias usado para entregar aplicaciones de software.
+
+ Cyber Defense Center: Seguridad de red y sistemas informáticos.
+
+ SIEM-->Recolecta de log
+
+ seguridad biometrica:uso de datos biométricos para la identificación, el control de acceso y la autenticación.
+
+Honey port: mecanismo de ciberseguridad que simula un objetivo de ataque diseñado para alejar a los ciberdelincuentes.
+
+NIST--> National Institute of Standards and Technology.
+
+Vulnerabilidad:  debilidad existente en un sistema que puede ser utilizada por una persona malintencionada para comprometer su seguridad.
+
+SAMM--> Modelo de madurez de la seguridad en el software
+ 

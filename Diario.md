@@ -80,4 +80,8 @@ Por último, a partir de las 12, reunion de equipo para proseguir con la present
 19/05/2023 - Viti :)
 
 Seguimos tabajando la presentación del proyecto.
-Se han añadido términos al glosario.       
+Se han añadido términos al glosario. 
+
+22/05/2023 - Adrián Naves
+
+Seguimos trabajando en el proyecto, terminando retoques y tuvimos una charla de ciberseguridad.

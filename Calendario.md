@@ -1,2 +1,1 @@
-![](https://i.ibb.co/ftF2yjw/Microsoft-Teams-image.png)
-![](https://i.ibb.co/1QD55MY/Microsoft-Teams-image.png)
+![MicrosoftTeams-image](https://github.com/JuanRodrisama/CAPibaras/assets/131357210/840b12f5-0f68-44d4-961d-d7300d50a974)

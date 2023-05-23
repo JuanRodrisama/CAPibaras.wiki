@@ -224,9 +224,9 @@ Servidor de automatización open source escrito en Java. Está basado en el proy
 
 SaaS :es un modelo de distribución y de licencias usado para entregar aplicaciones de software.
 
+<h1> CIBErSEGURIDAD </h1>
+ 
  Cyber Defense Center: Seguridad de red y sistemas informáticos.
-
- SIEM-->Recolecta de log
 
  seguridad biometrica:uso de datos biométricos para la identificación, el control de acceso y la autenticación.
 
@@ -237,4 +237,18 @@ NIST--> National Institute of Standards and Technology.
 Vulnerabilidad:  debilidad existente en un sistema que puede ser utilizada por una persona malintencionada para comprometer su seguridad.
 
 SAMM--> Modelo de madurez de la seguridad en el software
+
+SOC (Security Operations Center) --> Equipo responsable de garantizar la seguridad de la información.
  
+Pentesting --> Abreviatura formada por dos palabras “penetration” y “testing” y es una práctica/técnica que consiste en atacar diferentes entornos o sistemas con la finalidad de encontrar y prevenir posibles fallos en el mismo.
+
+SIEM --> Refiere a una solución de seguridad que combina la gestión de información y eventos para proporcionar una visibilidad integral de la seguridad de una organización. 
+
+SOAR --> Es una metodología que combina la automatización y la orquestación de procesos de seguridad para mejorar la respuesta a incidentes.
+
+IR Modeling --> Modelo de Respuesta Inmediata.
+
+TH (threat hunting) --> Caza de amenazas
+
+CDC (Continuous Detection and Response) --> En seguridad cibernética se refiere a una estrategia y conjunto de prácticas que se centran en la detección continua y la respuesta rápida a las amenazas y los incidentes de seguridad.
+

@@ -85,3 +85,7 @@ Se han añadido términos al glosario.
 22/05/2023 - Adrián Naves
 
 Seguimos trabajando en el proyecto, terminando retoques y tuvimos una charla de ciberseguridad.
+
+23/05/2023 - MiguelLafu
+
+Continuamos realizando tareas relacionadas con la presentación, creando el Mural para nuestras presentaciones, también se determinó y presento que la idea del proyecto, el cual se ejecutará en Azure y utilizando contenedores. En relación al shadowing algunos compañeros han tenido su presentación y descubrimiento de la torre en la cual se les ha seleccionado, otros  ya han comenzado a recibir lecciones por parte de sus tutores en cada torre.

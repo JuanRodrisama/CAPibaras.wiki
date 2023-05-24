@@ -252,3 +252,4 @@ TH (threat hunting) --> Caza de amenazas
 
 CDC (Continuous Detection and Response) --> En seguridad cibernética se refiere a una estrategia y conjunto de prácticas que se centran en la detección continua y la respuesta rápida a las amenazas y los incidentes de seguridad.
 
+WannaCry --> WannaCry es un ejemplo de ransomware de cifrado, un tipo de software malicioso (malware) que los cibercriminales utilizan a fin de extorsionar a un usuario para que pague. El ransomware ataca cifrando archivos valiosos para que no puedas acceder a ellos, o bien bloqueando tu acceso al ordenador para que no puedas utilizarlo.

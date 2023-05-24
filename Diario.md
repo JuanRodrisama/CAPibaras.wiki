@@ -93,5 +93,5 @@ Continuamos realizando tareas relacionadas con la presentación, creando el Mura
 24/05/2023 - M.A.S
 
 En el día de hoy el equipo Capibaras contaba con tres bajas importantes en el equipo: Juan Manuel Nodal (que pudo asistir,no obstante,a la Daily en modo presencial)y servidor,Mauro Álvarez(conectado en remoto a una charla de la torre de Multicliente),ambos con tutorías presenciales en su centro de estudios de procedencia, trabajando en sus respectivos proyectos de fin de ciclo. Por otra parte,Adrian Naves causa baja por razones médicas.
-Así,los cuatro miembros restantes acudieron al centro de trabajo en modalidad presencial, trabajando denodadamente tanto en la presentación del proyecto interno de Cap así como en su vertiente práctica, labor en la que Juan Rodríguez ha efectuado un notable progreso.
-El resto de notables miembros del formidable equipo han continuado en su proces de adaptación en sus respectivas asignaciones en shadowing. Un apasionante día que no es más que el comienzo de una labor exigente y desafiante.
+Así,los cuatro miembros restantes acudieron al centro de trabajo en modalidad presencial, trabajando denodadamente tanto en la presentación del proyecto interno de Cap así como en su vertiente práctica, labor en la que Juan Rodríguez ha efectuado un sustancial progreso.
+El resto de notables miembros del formidable equipo han continuado en su proceso de adaptación en sus respectivas asignaciones en shadowing. Un apasionante día que no es más que el comienzo de una labor exigente y desafiante.

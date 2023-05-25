@@ -5,6 +5,13 @@
             <li>Producto Owner: Prioriza las caracteristicas y funcionalidades a implementar y se asegura de que el equipo este trabajando en tareas adecuadas. </li>
             <li>Scrum Master: Lidera los equipos garantizando que se sigan las practivas y principios de Scrum.</li>
             <li>Develoment Team: Miembros del equipo que se encargan de implementar las caracteristicas y funcionalidades del producto.</li>
+            <li>ESOAR (Eliminate, Standardize, Optimize, Automate, Robotize) identifica oportunidades para eliminar procesos por adelantado si es necesario, y mejora sus inversiones existentes en tecnología, estableciendo la agenda para un enfoque holístico de la transformación de sus operaciones empresariales.  </li>
+            <li>Entorno VUCA - Cuando decimos que un entorno es VUCA, significa que nos encontramos ante un entorno que trae consigo una serie de desafíos, a los que la organización debe hacer frente, motivados por determinadas causas externas.  </li>
+            <li>Agile Playbook - Es un conjunto de directrices y procesos utilizados en el desarrollo de software. Ayuda a un equipo a mejorar su forma de trabajar. Sin embargo, esto no se consigue de la noche a la mañana, y se necesita tiempo y esfuerzo para redactar un documento de este tipo. </li>
+            <li>Muda: Desperdicio Mura: Discrepancia.</li> 
+            <li>Variabilidad del flujo de trabajo. Interrupciones en el flujo de trabajo. Tiempo muerto. </li>
+            <li>Muri: Tensión. Sobrecarga de trabajo que produce cuellos de botella.</li>
+            <li>Me caeis mal UwU</li>
         </ul>
     </li>
     <li><b>Itil:</b> Metodología para atender a los clientes de una manera enfocada a el desarrollo de un  servicio ien ontrolado y de la manera mas eficiente. </li>

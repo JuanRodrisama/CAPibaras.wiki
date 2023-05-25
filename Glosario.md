@@ -8,8 +8,8 @@
             <li>ESOAR (Eliminate, Standardize, Optimize, Automate, Robotize) identifica oportunidades para eliminar procesos por adelantado si es necesario, y mejora sus inversiones existentes en tecnología, estableciendo la agenda para un enfoque holístico de la transformación de sus operaciones empresariales.  </li>
             <li>Entorno VUCA - Cuando decimos que un entorno es VUCA, significa que nos encontramos ante un entorno que trae consigo una serie de desafíos, a los que la organización debe hacer frente, motivados por determinadas causas externas.  </li>
             <li>Agile Playbook - Es un conjunto de directrices y procesos utilizados en el desarrollo de software. Ayuda a un equipo a mejorar su forma de trabajar. Sin embargo, esto no se consigue de la noche a la mañana, y se necesita tiempo y esfuerzo para redactar un documento de este tipo. </li>
-            <li>Muda: Desperdicio Mura: Discrepancia.</li> 
-            <li>Variabilidad del flujo de trabajo. Interrupciones en el flujo de trabajo. Tiempo muerto. </li>
+            <li>Muda: Desperdicio.</li> 
+            <li>Mura: Discrepancia. Variabilidad del flujo de trabajo. Interrupciones en el flujo de trabajo. Tiempo muerto. </li>
             <li>Muri: Tensión. Sobrecarga de trabajo que produce cuellos de botella.</li>
             <li>Me caeis mal UwU</li>
         </ul>

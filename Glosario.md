@@ -149,7 +149,7 @@ La cultura DevOps es una forma de trabajo en equipo entre desarrolladores (Dev) 
 
 # SISTEMAS OPERATIVOS
 
-##Solaris(Oracle)
+## Solaris(Oracle)
 Sistema operativo de tipo <i>Unix</i> desarrollado en 1992 por Sun Microsystems.software privativo.usa una base de código común para la arquitectura que soporta SPARC y x86. Esta arquitectura puede soportar un gran número de dispositivos, ganándose merecidamente la fama de ser muy competente para el multiprocesamiento simétrico (SMP). aplicación de interfaces binaria (ABI), que ejecuta el software en cualquier sistema operativo que cuente con una arquitectura de microprocesador idéntica.
 
 # SOFTWARE

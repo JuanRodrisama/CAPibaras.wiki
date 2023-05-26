@@ -99,3 +99,13 @@ El resto de notables miembros del formidable equipo han continuado en su proceso
 25/05/2023 - Adrián Naves
 
 En el día de hoy hemos estado con la parte técnica del proyecto, luego en su mayoría estuvieron con el shadowing, seguimos con la master class y terminamos con unas presentaciones de linkedin en vez del feedback.
+
+26/05/2023 - Juan M. Nodal
+
+Today the group had to deal with the absence of two important members: Juan and Adrián. During the Daily, it was announced that the long awaited team-building session in English would finally take place. In this session we are going to discuss a video named "10 ways to have a better conversation", by Celeste Headlle.
+
+After the Daily, the resilient survivors of the team went on to their respective shadowing tasks, except for Daniel, who first had a small meeting to discuss his knowledge of the English language. Mauro focused his efforts on a VMware course, necessary for his performance in Multiclient, while waiting for a call from his supervisors. Lafu left our premises to make his way to the other building, where his SAP colleagues are located. Víctor continued with a Python course while, like Mauro, waited for the call from Multiclient. Juan Manuel spent the morning expanding his knowledge of tool administration and monitoring. Daniel joined the Wintel department of the Telefónica project once his previous meeting was over. On the first light of the fifth day, at dawn, we looked to the east and caught a glimpse of Juan arriving at the office. He immediately joined his assignment in Multiclient.
+
+At 12:30, we had the long-awaited English team building session. It was a light and fun session where we realized that most of us need to improve our English. Regarding the topic of the video, we discussed the manners we already use in our conversations and the manners we could apply to improve.
+
+Finally, we ended the day with a quick feedback session. Have a great weekend!

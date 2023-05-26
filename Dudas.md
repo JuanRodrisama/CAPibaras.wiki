@@ -7,3 +7,4 @@
 
 - [ ] Por qué somos tan sexys?
 - [ ] Si planteamos que "Esta frase es falsa",¿LO ES?. Think about it.
+- [ ] En un pueblo hay un barbero que afeita únicamente a aquellos hombres que no se afeitan a sí mismos. La pregunta es: ¿El barbero debe afeitarse a sí mismo o no? 

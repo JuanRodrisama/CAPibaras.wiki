@@ -79,7 +79,7 @@ Por último, a partir de las 12, reunion de equipo para proseguir con la present
 
 19/05/2023 - Viti :)
 
-Seguimos tabajando la presentación del proyecto.
+Seguimos trabajando la presentación del proyecto.
 Se han añadido términos al glosario. 
 
 22/05/2023 - Adrián Naves

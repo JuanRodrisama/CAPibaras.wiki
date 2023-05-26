@@ -37,13 +37,12 @@ Servicio de infraestructura y almacenamiento remoto que permite a los usuarios a
     <li>Plataforma como estructura (Paas): Proporiona la posibilidad de crear y alojar aplicaciones sin tener que preocuparse de la infraestructura.</li>
     <li>Software como servicio (SaaS): Proporciona a los usuarios acceso a las aplicaciones y software a traves de internet sin tener que instalar ningun programa en local.</li>
 </ul>
-# VMware
-<ul>
+## VMware
 Empresa de software que se especializa en virtualización y computación en la nube.Proporciona una serie de productos y servicios que son especialmente adecuados para virtualizar un centro de datos. Entre las ventajas de aprovechar VMware para la virtualización, se encuentran los siguientes:
-
-    <li>Ahorro en costos al particionar un único servidor físico en varias máquinas virtuales.</li>
-    <li>Mayor agilidad y flexibilidad de la TI para distribuir la carga de trabajo a través de su infraestructura como mejor le parezca.</li>
-    <li>Implementación, administración y mantenimiento optimizados de las máquinas virtuales.</li>
+<ul>
+<li>Ahorro en costos al particionar un único servidor físico en varias máquinas virtuales.</li>
+<li>Mayor agilidad y flexibilidad de la TI para distribuir la carga de trabajo a través de su infraestructura como mejor le parezca.</li>
+<li>Implementación, administración y mantenimiento optimizados de las máquinas virtuales.</li>
 </ul>
 ## AWS
 <ul>

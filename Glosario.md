@@ -146,6 +146,12 @@ La cultura DevOps es una forma de trabajo en equipo entre desarrolladores (Dev) 
 <li><b>TEST/b</li>
     <li><b>selenium(java)</b>conjunto de utilidades que facilita la labor de obtener juegos de pruebas para aplicaciones web. Para ello nos permite grabar, editar y depurar casos de prueba, que podrán ser ejecutados de forma automática e iterativa posteriormente.</li>
 </ul>
+
+# SISTEMAS OPERATIVOS
+
+##<b>Solaris(Oracle)</b>
+Sistema operativo de tipo <i>Unix</i> desarrollado en 1992 por Sun Microsystems.software privativo.usa una base de código común para la arquitectura que soporta SPARC y x86. Esta arquitectura puede soportar un gran número de dispositivos, ganándose merecidamente la fama de ser muy competente para el multiprocesamiento simétrico (SMP). aplicación de interfaces binaria (ABI), que ejecuta el software en cualquier sistema operativo que cuente con una arquitectura de microprocesador idéntica.
+
 # SOFTWARE
 <ul> 
 

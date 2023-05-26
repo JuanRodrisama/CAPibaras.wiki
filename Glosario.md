@@ -11,7 +11,7 @@
             <li>Muda: Desperdicio.</li> 
             <li>Mura: Discrepancia. Variabilidad del flujo de trabajo. Interrupciones en el flujo de trabajo. Tiempo muerto. </li>
             <li>Muri: Tensión. Sobrecarga de trabajo que produce cuellos de botella.</li>
-            <li>Me caeis mal UwU</li>
+            <li>Me caéis mal UwU</li>
         </ul>
     </li>
     <li><b>Itil:</b> Metodología para atender a los clientes de una manera enfocada a el desarrollo de un  servicio ien ontrolado y de la manera mas eficiente. </li>

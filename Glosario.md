@@ -274,3 +274,15 @@ TH (threat hunting) --> Caza de amenazas
 CDC (Continuous Detection and Response) --> En seguridad cibernética se refiere a una estrategia y conjunto de prácticas que se centran en la detección continua y la respuesta rápida a las amenazas y los incidentes de seguridad.
 
 WannaCry --> WannaCry es un ejemplo de ransomware de cifrado, un tipo de software malicioso (malware) que los cibercriminales utilizan a fin de extorsionar a un usuario para que pague. El ransomware ataca cifrando archivos valiosos para que no puedas acceder a ellos, o bien bloqueando tu acceso al ordenador para que no puedas utilizarlo.
+
+
+
+<h1>DevOps</h1>
+
+
+Microservicios --> Los microservicios son un enfoque arquitectónico y organizativo para el desarrollo de software donde el software está compuesto por pequeños servicios independientes que se comunican a través de API bien definidas.
+
+Serverless computing --> Es un modelo de ejecución de computación en la nube en el que el proveedor de los servicios en la nube destina por demanda recursos de las máquinas virtuales
+
+
+Event driven architecture --> Es un patrón de arquitectura software que promueve la producción, detección, consumo de, y reacción a eventos. Un evento puede ser definido como "un cambio significativo en un estado".

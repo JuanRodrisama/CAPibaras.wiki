@@ -10,3 +10,16 @@
 - [ ] En un pueblo hay un barbero que afeita únicamente a aquellos hombres que no se afeitan a sí mismos. La pregunta es: ¿El barbero debe afeitarse a sí mismo o no? 
 - [ ] Si Dios es omnipotente y se le plantea la pregunta de si puede crear una roca tan pesada que no pueda levantarla. ¿Podría? 「それについて考えてみてください」
 - [ ] Tengo ojos pero no veo, tengo una boca pero no hablo. Siempre corro pero nunca camino. ¿Qué soy?
+- [] En el mundo digital, mi enigma se esconde,
+Soy un conjunto de nodos, un grupo que responde.
+Administro contenedores, soy ágil y veloz,
+Escalo servicios, en el cloud o en un cluster feroz.
+
+Mis líderes deciden mi arquitectura,
+Balancean la carga, sin perder la compostura.
+Conozco la escalabilidad, en mi ADN está,
+Y aunque soy poderoso, al caer, me repondré.
+
+¿Quién soy yo en esta danza de la tecnología?
+Un sistema orquestado, con gran sincronía.
+Un misterioso acertijo, una respuesta he de dar

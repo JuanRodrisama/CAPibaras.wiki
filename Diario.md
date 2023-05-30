@@ -114,3 +114,7 @@ Finally, we ended the day with a quick feedback session. Have a great weekend!
 29/05/2023 - Dani
 
 Empezamos con la daily meeting, luego hicimos team building para hablar sobre proyecto, después cada uno hizo el shadowing, a las 12:30 tuvimos la masterclass de Miguel Ángel y acabamos con el feedback.
+
+30/05/2023 - Juan Rodriguez
+
+Después de la daily nos reunimos, dividimos las tareas y comenzamos a hacer un guión para el proyecto y continuamos con la parte técnica de terraform. Luego cada uno tuvo su shadowing, team building de inglés y feedback.

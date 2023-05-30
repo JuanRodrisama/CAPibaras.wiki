@@ -113,4 +113,4 @@ Finally, we ended the day with a quick feedback session. Have a great weekend!
 
 29/05/2023 - Dani
 
-Empezamos con la dealy meeting, luego hicimos team building para hablar sobre proyecto, después cada uno hizo el shadowing, a las 12:30 tuvimos la masterclass de Miguel Ángel y acabamos con el feedback.
+Empezamos con la daily meeting, luego hicimos team building para hablar sobre proyecto, después cada uno hizo el shadowing, a las 12:30 tuvimos la masterclass de Miguel Ángel y acabamos con el feedback.

@@ -119,6 +119,6 @@ Empezamos con la daily meeting, luego hicimos team building para hablar sobre pr
 
 Después de la daily nos reunimos, dividimos las tareas y comenzamos a hacer un guión para el proyecto y continuamos con la parte técnica de terraform. Luego cada uno tuvo su shadowing, team building de inglés y feedback.
 
-31/0/2023 - Adrián Naves
+31/05/2023 - Adrián Naves
 
 En el día de hoy hemos seguido con el proyecto viendo que lo que teniamos era poco y tenemos que añadir cosas nuevas, también estuvimos cada uno con su shadowing y tuvimos un team building con Theini.

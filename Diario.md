@@ -122,3 +122,7 @@ Después de la daily nos reunimos, dividimos las tareas y comenzamos a hacer un 
 31/05/2023 - Adrián Naves
 
 En el día de hoy hemos seguido con el proyecto viendo que lo que teniamos era poco y tenemos que añadir cosas nuevas, también estuvimos cada uno con su shadowing y tuvimos un team building con Theini.
+
+31/05/2023 - Adrián Naves
+
+En el día de hoy hemos seguido con el proyecto viendo que lo que teniamos era poco y tenemos que añadir cosas nuevas, también estuvimos cada uno con su shadowing y tuvimos un team building con Theini.

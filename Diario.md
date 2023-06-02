@@ -118,3 +118,8 @@ Empezamos con la daily meeting, luego hicimos team building para hablar sobre pr
 30/05/2023 - Juan Rodriguez
 
 Después de la daily nos reunimos, dividimos las tareas y comenzamos a hacer un guión para el proyecto y continuamos con la parte técnica de terraform. Luego cada uno tuvo su shadowing, team building de inglés y feedback.
+
+02/06/2023 - M.A.S
+
+Daily ejecutiva en la que se menciona un interesante ejercicio realizda por nuestros compañeros malagueños, eximia y emotiva.
+Por otro lado, otro insigne compañero de las cálidas y soleadas costas mediterráneas ha tenido a bien, en un ejercicio de generosidad y desprendimiento, compartir su presentación para el, deseamos,muy exitoso Trabajo de Fin de Grado.

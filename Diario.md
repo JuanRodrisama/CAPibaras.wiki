@@ -122,7 +122,7 @@ Después de la daily nos reunimos, dividimos las tareas y comenzamos a hacer un 
 <<<<<<< HEAD
 02/06/2023 - M.A.S
 
-Daily ejecutiva en la que se menciona un interesante ejercicio realizda por nuestros compañeros malagueños, eximia y emotiva.
+Daily ejecutiva en la que se menciona un interesante ejercicio realizado por nuestros compañeros malagueños, eximia y emotiva.
 Por otro lado, otro insigne compañero de las cálidas y soleadas costas mediterráneas ha tenido a bien, en un ejercicio de generosidad y desprendimiento, compartir su presentación para el, deseamos,muy exitoso Trabajo de Fin de Grado.
 =======
 31/05/2023 - Adrián Naves

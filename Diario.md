@@ -129,7 +129,7 @@ En el día de hoy hemos seguido con el proyecto viendo que lo que teniamos era p
 01/06/2023 - Lafu
 
 Tras la daily hemos continuado con la presentación y avanzando con el proyecto.
->>>>>>> 0cdd6c4a7834237297d14830ed7a21143b4b8839
+
 
 02/06/2023 - M.A.S
 

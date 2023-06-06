@@ -95,8 +95,8 @@ El back end del sitio web consiste en un servidor, una aplicación y una base de
 </li>
 </ul>
 
+# HERRAMIENTAS
 
-#HERRAMIENTAS
 <ul>
     <li><b>GRAFANA</b>
     <li>Herramienta para visualizar datos de serie temporales.

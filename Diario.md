@@ -144,4 +144,4 @@ Avances proyecto parte técnica
 06/06/2023
 Daily
 Shadowing
-Avances proyecto parte técnica
+Avances proyecto parte técnica y presentación

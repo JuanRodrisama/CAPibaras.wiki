@@ -141,7 +141,6 @@ Shadowing
 Avances proyecto parte técnica
 
 
-06/06/2023
-Daily
-Shadowing
-Avances proyecto parte técnica y presentación
+06/06/2023 - Juan M.
+
+Tras una daily con altas dosis de ejecutivismo (?) en la que vimos que Theini ya había asignado fechas para las presentaciones de los proyectos, pasamos a las asignaciones de shadowing. Como no todos tenemos la misma duración de sesiones, se aprovecharon los tiempos muertos para dedicarlos al proyecto. En este tema, se ha avanzado bastante en su parte técnica, recibiendo por primera vez el visto bueno de Samu. Finalmente, se realizó una sesión de feedback express para terminar el día.

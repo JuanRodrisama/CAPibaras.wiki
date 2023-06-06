@@ -133,3 +133,15 @@ Tras la daily hemos continuado con la presentación y avanzando con el proyecto.
 
 Daily ejecutiva en la que se menciona un interesante ejercicio realizado por nuestros compañeros malagueños, eximia y emotiva.
 Por otro lado, otro insigne compañero de las cálidas y soleadas costas mediterráneas ha tenido a bien, en un ejercicio de generosidad y desprendimiento, compartir su presentación para el, deseamos,muy exitoso TFG(Trabajo de Fin de Grado).
+
+05/06/2023 - Viti
+
+Daily
+Shadowing
+Avances proyecto parte técnica
+
+
+06/06/2023
+Daily
+Shadowing
+Avances proyecto parte técnica

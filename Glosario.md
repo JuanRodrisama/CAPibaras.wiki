@@ -98,7 +98,7 @@ El back end del sitio web consiste en un servidor, una aplicación y una base de
 # HERRAMIENTAS
 
 <ul>
-    <li><b>GRAFANA</b>
+    <li><b>GRAFANA</b></li>
     Herramienta para visualizar <i>datos</i> de serie temporales.
 A partir de una serie de datos recolectados obtendremos un panorama gráfico de la situación de una empresa u organización.
 

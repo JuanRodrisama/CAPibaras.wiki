@@ -104,6 +104,11 @@ A partir de una serie de datos recolectados obtendremos un panorama gráfico de 
 </li>
 </ul>
 
+<ul>
+    <li><b>Moba Xterm</b></li>
+     Similar al putty,herramientas para computación remota. En una sola aplicación de Windows, proporciona una amplia variedad de funciones diseñadas especialmente para programadores, webmasters, administradores de IT y prácticamente todos los usuarios que necesiten manejar sus tareas remotas de una manera más sencilla.
+</ul>
+
 ## MIDDLEWARE
 <ul>
     <li>El término <i>middleware</i> se refiere al sistema de software que ofrece funciones y servicios de nube comunes para las aplicaciones, de modo que los desarrolladores y los equipos de operaciones puedan diseñarlas e implementarlas con mayor eficiencia. Además, permite conectar las aplicaciones, los datos y los usuarios. By RedHat.</li>

@@ -99,10 +99,11 @@ El back end del sitio web consiste en un servidor, una aplicación y una base de
 
 <ul>
     <li><b>GRAFANA</b>
-    <li>Herramienta para visualizar datos de serie temporales.
+    <li>Herramienta para visualizar <i>datos</i>de serie temporales.
 A partir de una serie de datos recolectados obtendremos un panorama gráfico de la situación de una empresa u organización.
 </li>
 </ul>
+
 ## MIDDLEWARE
 <ul>
     <li>El término <i>middleware</i> se refiere al sistema de software que ofrece funciones y servicios de nube comunes para las aplicaciones, de modo que los desarrolladores y los equipos de operaciones puedan diseñarlas e implementarlas con mayor eficiencia. Además, permite conectar las aplicaciones, los datos y los usuarios. By RedHat.</li>

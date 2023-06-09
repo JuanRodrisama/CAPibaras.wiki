@@ -153,3 +153,7 @@ Tras acabar la daily cada uno se puso con el shadowing, lugo tuvimos charla sobr
 
 Después de la daily, el equipo habló sobre el proyecto. Se acabó el grueso de la parte técnica, quedando solamente retocar algunas pequeñas cosas. Luego, cada uno tuvo su shadowing. Mauro y Juan les asignaron otro shadowing y tuvieron una reunión con Manjón para pasar a Telefónica.
 No hubo daily, así que después del shadowing se dedicó íntegramente al proyecto.
+
+9/6/2023 - Dani
+
+Hemos empezado con la daily meeting, despues cada uno hizo su shadowing, seguimos con el proyecto y finalicemos con feedback.

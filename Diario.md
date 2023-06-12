@@ -157,3 +157,7 @@ No hubo daily, así que después del shadowing se dedicó íntegramente al proye
 9/6/2023 - Dani
 
 Hemos empezado con la daily meeting, despues cada uno hizo su shadowing, seguimos con el proyecto y finalicemos con feedback.
+
+12/06/2023
+
+En el día de hoy estuvimos después del daily preparando completamente la presentación para enseñarsela a la gente de Madrid y tener una idea para presentar el miércoles.

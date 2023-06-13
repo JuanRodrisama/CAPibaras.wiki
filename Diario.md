@@ -160,4 +160,9 @@ Hemos empezado con la daily meeting, despues cada uno hizo su shadowing, seguimo
 
 12/06/2023 - Adrián Naves
 
-En el día de hoy estuvimos después del daily preparando completamente la presentación para enseñarsela a la gente de Madrid y tener una idea para presentar el miércoles.
+En el día de hoy estuvimos después del daily preparando completamente la presentación para enseñársela a la gente de Madrid y tener una idea para presentar el miércoles.
+
+13/06/2023 - Lafu
+
+Tras la daily, hablamos sobre la presentación continuamos yendo a nuestros respectivos 'sombreamientos', y finalizando el día avanzados la presentación.
+

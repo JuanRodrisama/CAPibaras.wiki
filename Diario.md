@@ -171,4 +171,6 @@ En el día de hoy estuvimos después del daily preparando completamente la prese
 
 Tras la daily, hablamos sobre la presentación continuamos yendo a nuestros respectivos 'sombreamientos', y finalizando el día avanzados la presentación.
 
->>>>>>> 3be22ab1483387b1fa61f1d5ae677834efeaeb3a
+16/06/2023 - M.A.S
+
+En la jornada del viernes, hemos tenido una sesión especial de retos con dos equipos, con una serie de pruebas técnicas, físicas y,por momentos, filosóficas.

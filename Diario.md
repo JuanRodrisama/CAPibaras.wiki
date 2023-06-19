@@ -148,3 +148,7 @@ Tras una daily con altas dosis de ejecutivismo (?) en la que vimos que Theini ya
 07/06/2023 - Dani
 
 Tras acabar la daily cada uno se puso con el shadowing, lugo tuvimos charla sobre las nuevas tecnologías y finalizamos con un feedback.
+
+16/07/2023
+
+Día de actividades de team building y jornada de juegos.

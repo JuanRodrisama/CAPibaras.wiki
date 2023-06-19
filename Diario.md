@@ -149,6 +149,26 @@ Tras una daily con altas dosis de ejecutivismo (?) en la que vimos que Theini ya
 
 Tras acabar la daily cada uno se puso con el shadowing, lugo tuvimos charla sobre las nuevas tecnologías y finalizamos con un feedback.
 
+<<<<<<< HEAD
 16/07/2023
 
 Día de actividades de team building, cantes y bailes regionales varios.
+=======
+8/6/23 - Juan Rodríguez García - San Pedro
+
+Después de la daily, el equipo habló sobre el proyecto. Se acabó el grueso de la parte técnica, quedando solamente retocar algunas pequeñas cosas. Luego, cada uno tuvo su shadowing. Mauro y Juan les asignaron otro shadowing y tuvieron una reunión con Manjón para pasar a Telefónica.
+No hubo daily, así que después del shadowing se dedicó íntegramente al proyecto.
+
+9/6/2023 - Dani
+
+Hemos empezado con la daily meeting, despues cada uno hizo su shadowing, seguimos con el proyecto y finalicemos con feedback.
+
+12/06/2023 - Adrián Naves
+
+En el día de hoy estuvimos después del daily preparando completamente la presentación para enseñársela a la gente de Madrid y tener una idea para presentar el miércoles.
+
+13/06/2023 - Lafu
+
+Tras la daily, hablamos sobre la presentación continuamos yendo a nuestros respectivos 'sombreamientos', y finalizando el día avanzados la presentación.
+
+>>>>>>> 3be22ab1483387b1fa61f1d5ae677834efeaeb3a

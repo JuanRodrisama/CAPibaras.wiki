@@ -151,4 +151,4 @@ Tras acabar la daily cada uno se puso con el shadowing, lugo tuvimos charla sobr
 
 16/07/2023
 
-Día de actividades de team building y jornada de juegos.
+Día de actividades de team building y jornada de dar vergüencita.

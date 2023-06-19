@@ -169,4 +169,4 @@ Tras la daily, hablamos sobre la presentación continuamos yendo a nuestros resp
 
 16/06/2023 - M.A.S
 
-En la jornada del viernes, hemos tenido una sesión especial de retos con dos equipos, con una serie de pruebas técnicas, físicas y,por momentos, filosóficas. Con catastróficos resultados.
+En la jornada del viernes, hemos tenido una sesión especial de retos con dos equipos, con una serie de pruebas técnicas, físicas y,por momentos, filosóficas. Con catastróficos resultados...
